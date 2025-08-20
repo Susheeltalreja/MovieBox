@@ -1,0 +1,3183 @@
+@import url('https://fonts.googleapis.com/css2?family=Bungee&family=Lobster&family=Saira:ital,wght@0,100..900;1,100..900&family=Tektur:wght@400..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bungee&family=Lobster&family=Saira:ital,wght@0,100..900;1,100..900&family=Tektur:wght@400..900&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Intel+One+Mono:ital,wght@0,300..700;1,300..700&display=swap');
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #F8FAFC;
+  color: #000000;
+  font-family: 'Inter', sans-serif;
+  overflow-x: hidden;
+  margin: 0;
+  padding: 0;
+
+}
+
+.row {
+  margin-right: 0 !important;
+  margin-left: 0 !important;
+}
+
+
+#nav {
+  background: #1E293B !important;
+  font-family: "Saira", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 300;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+
+.navbar-toggler {
+  width: 35px !important;
+  height: 26px !important;
+  position: relative !important;
+  border: none !important;
+  background: transparent;
+  z-index: 1001;
+}
+
+.navbar-toggler .line {
+  display: block;
+  height: 2px !important;
+  width: 100%;
+  background-color: white;
+  position: absolute;
+  left: 0;
+  transition: all 0.3s ease;
+  border-radius: 5px;
+}
+
+.navbar-toggler .top {
+  top: 0;
+}
+
+.navbar-toggler .middle {
+  top: 13px;
+}
+
+.navbar-toggler .bottom {
+  bottom: 0;
+}
+
+.navbar-toggler.active .top {
+  transform: rotate(45deg);
+  top: 13px;
+}
+
+.navbar-toggler.active .middle {
+  opacity: 0;
+}
+
+.navbar-toggler.active .bottom {
+  transform: rotate(-45deg);
+  bottom: 13px;
+}
+
+#lists {
+  color: snow !important;
+
+}
+
+.bread {
+  font-family: "Intel One Mono", monospace;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+}
+
+.button {
+  all: unset;
+  cursor: pointer;
+  position: relative;
+  border-radius: 100em;
+  background-color: rgba(0, 0, 0, 0.75);
+}
+
+.button::after {
+  content: "";
+  position: absolute;
+  z-index: 0;
+  width: calc(100% + 0.2em);
+  height: calc(100% + 0.2em);
+  top: -0.15em;
+  left: -0.15em;
+  border-radius: inherit;
+  background: linear-gradient(-135deg,
+      rgba(5, 5, 5, 0.5),
+      transparent 20%,
+      transparent 100%);
+  filter: blur(0.0125em);
+  opacity: 0.25;
+  mix-blend-mode: multiply;
+}
+
+.button .button-outer {
+  position: relative;
+  z-index: 1;
+  border-radius: inherit;
+  transition: box-shadow 300ms ease;
+  will-change: box-shadow;
+  will-change: box-shadow;
+  box-shadow:
+    0 0.05em 0.05em -0.01em rgb(0, 0, 0),
+    0 0.01em 0.01em -0.01em rgba(0, 0, 0, 0.5),
+    0.15em 0.3em 0.1em -0.01em rgba(0, 0, 0, 0.25);
+}
+
+.button:hover .button-outer {
+  box-shadow:
+    0 0 0 0 rgb(255, 255, 255),
+    0 0 0 0 rgba(255, 255, 255, 0.5),
+    0 0 0 0 rgba(255, 255, 255, 0.25);
+}
+
+.button-inner {
+  --inset: 0.035em;
+  position: relative;
+  z-index: 1;
+  border-radius: inherit;
+  padding: 0.5em 0.9em;
+  background-image: linear-gradient(135deg,
+      rgba(230, 230, 230, 1),
+      rgba(180, 180, 180, 1));
+  transition:
+    box-shadow 300ms ease,
+    clip-path 250ms ease,
+    background-image 250ms ease,
+    transform 250ms ease;
+  will-change: box-shadow, clip-path, background-image, transform;
+  overflow: clip;
+  clip-path: inset(0 0 0 0 round 100em);
+  box-shadow:
+    /* 1 */
+    0 0 0 0 inset rgba(255, 255, 255, 0.1),
+    /* 2 */
+    -0.05em -0.05em 0.05em 0 inset rgba(255, 255, 255, 0.25),
+    /* 3 */
+    0 0 0 0 inset rgba(255, 255, 255, 0.1),
+    /* 4 */
+    0 0 0.05em 0.2em inset rgba(255, 255, 255, 0.25),
+    /* 5 */
+    0.025em 0.05em 0.1em 0 inset rgba(255, 255, 255, 1),
+    /* 6 */
+    0.12em 0.12em 0.12em inset rgba(255, 255, 255, 0.25),
+    /* 7 */
+    -0.075em -0.25em 0.25em 0.1em inset rgba(5, 5, 5, 0.25);
+}
+
+.button:hover .button-inner {
+  clip-path: inset(clamp(1px, 0.0625em, 2px) clamp(1px, 0.0625em, 2px) clamp(1px, 0.0625em, 2px) clamp(1px, 0.0625em, 2px) round 100em);
+  box-shadow:
+    /* 1 */
+    0.1em 0.15em 0.05em 0 inset rgba(5, 5, 5, 0.75),
+    /* 2 */
+    -0.025em -0.03em 0.05em 0.025em inset rgba(5, 5, 5, 0.5),
+    /* 3 */
+    0.25em 0.25em 0.2em 0 inset rgba(5, 5, 5, 0.5),
+    /* 4 */
+    0 0 0.05em 0.5em inset rgba(255, 255, 255, 0.15),
+    /* 5 */
+    0 0 0 0 inset rgba(255, 255, 255, 1),
+    /* 6 */
+    0.12em 0.12em 0.12em inset rgba(255, 255, 255, 0.25),
+    /* 7 */
+    -0.075em -0.12em 0.2em 0.1em inset rgba(5, 5, 5, 0.25);
+}
+
+.button .button-inner span {
+  position: relative;
+  z-index: 4;
+  letter-spacing: -0.05em;
+  font-weight: 500;
+  color: black;
+  background-image: linear-gradient(135deg,
+      rgba(25, 25, 25, 1),
+      rgba(75, 75, 75, 1));
+  -webkit-background-clip: text;
+  background-clip: text;
+  transition: transform 250ms ease;
+  display: block;
+  will-change: transform;
+  text-shadow: rgba(0, 0, 0, 0.1) 0 0 0.1em;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+}
+
+#bold {
+  color: black;
+}
+
+.button:hover .button-inner span {
+  transform: scale(0.975);
+}
+
+.button:active .button-inner {
+  transform: scale(0.975);
+}
+
+#carouselId {
+
+  height: 500px;
+
+}
+
+#hero-sec {
+
+  background-color: #1E293B;
+  height: 400px;
+  font-family: "Saira", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 800;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+
+
+#hero-head {
+  font-size: 60px;
+  margin-top: 60px;
+}
+
+#hero-sub {
+  font-size: 30px;
+}
+
+
+.bot {
+  font-size: 0.9rem !important;
+  padding: 1rem 2rem;
+  margin-left: 5px;
+  border: none;
+  outline: none;
+  border-radius: 0.4rem;
+  cursor: pointer;
+  text-transform: uppercase;
+  background-color: #1f1c1c;
+  color: rgb(255, 254, 254) !important;
+  font-weight: 700;
+  transition: 0.6s;
+  box-shadow: -20px 10px 20px rgba(0, 0, 0, 0.3);
+  text-decoration: none;
+}
+
+.bot:active {
+  scale: 0.92;
+}
+
+.bot:hover {
+  background: rgb(2, 29, 78);
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.681) 0%, rgba(255, 255, 255, 0.873) 60%) !important;
+  color: rgb(0, 0, 0) !important;
+}
+
+.custom-card {
+  position: relative;
+  width: 100%;
+  max-width: 410px;
+  height: auto;
+  aspect-ratio: 4 / 4.5;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+  background: azure;
+  transition: transform 0.3s ease-in-out;
+  margin: auto;
+  font-family: "Ubuntu", sans-serif;
+  font-weight: 300;
+  font-style: normal;
+}
+
+.custom-card img.card-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease, filter 0.4s ease;
+  display: block;
+}
+
+.custom-card .textBox {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  background: #1E293B;
+  padding: 20px 15px;
+  text-align: center;
+  opacity: 0;
+  transition: opacity 0.4s ease;
+  z-index: 2;
+  color: white !important;
+}
+
+.custom-card .head {
+  font-size: 20px;
+  font-weight: bold;
+  color: #ffffff;
+}
+
+.custom-card span {
+  font-size: 12px;
+  color: #ffffff;
+}
+
+.custom-card button.btn {
+  margin-top: 10px;
+  background-color: #222;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.custom-card:hover img.card-img {
+  transform: translateY(-30%) scale(1.1);
+  filter: blur(4px);
+}
+
+.custom-card:hover .textBox {
+  opacity: 1;
+}
+
+/* Top rated Movies */
+
+.outer-card {
+  width: 100%;
+  max-width: 410px;
+  height: 450px;
+  background-image: linear-gradient(163deg, #7d8581 0%, #000000 100%);
+  border-radius: 20px;
+  transition: all 0.3s;
+  margin: auto;
+}
+
+.inner-card {
+  width: 100%;
+  height: 100%;
+  background-color: #ffffff;
+  border-radius: 20px;
+  overflow: hidden;
+  transition: all 0.2s;
+  position: relative;
+}
+
+.inner-card:hover {
+  transform: scale(0.98);
+}
+
+.outer-card:hover {
+  box-shadow: 0px 0px 30px 1px #1E293B;
+}
+
+.responsive-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 20px;
+  transition: transform 0.4s ease, filter 0.4s ease;
+}
+
+.textBox {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  background: rgba(255, 255, 255, 0.95);
+  padding: 20px 15px;
+  text-align: center;
+  opacity: 0;
+  transition: opacity 0.4s ease;
+  z-index: 2;
+}
+
+.inner-card:hover .textBox {
+  opacity: 1;
+}
+
+.head {
+  font-size: 20px;
+  font-weight: bold;
+  color: #111;
+}
+
+.inner-card span {
+  font-size: 12px;
+  color: #555;
+}
+
+.inner-card button.btn {
+  margin-top: 10px;
+  background-color: #222;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* Movie CSS */
+
+.movie-card {
+
+  display: flex;
+  background-color: #000000;
+  align-items: stretch;
+  border-radius: 10px;
+  box-shadow: -10px 10px 10px rgba(0, 0, 0, 0.1) !important;
+  overflow: hidden;
+  width: 600px;
+  color: #F8FAFC;
+  font-family: 'Inter', sans-serif;
+
+
+}
+
+.movie-icon {
+  width: 300px;
+  padding: 5px;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  border-radius: 10px;
+}
+
+.movie-details {
+  flex: 1;
+  padding: 20px;
+}
+
+.movie-details h2 {
+  margin-top: 0;
+  font-size: 26px;
+  font-family: "Tektur", sans-serif !important;
+  font-optical-sizing: auto;
+  font-weight: 100 !important;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+
+.movie-details p {
+  margin: 8px 0;
+}
+
+.rating {
+  color: goldenrod;
+  font-weight: bold;
+}
+
+.trailer-btn {
+  display: inline-flex;
+  align-items: center;
+  background-color: #ffeba7;
+  color: #000000;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 8px;
+  margin-top: 20px;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.trailer-btn:hover {
+  background-color: #a5a7a9;
+}
+
+.trailer-btn span {
+  margin-left: 8px;
+}
+
+.movie-info h2 {
+  margin: 0;
+}
+
+.movie-info p {
+  margin: 5px 0;
+}
+
+.watch-btn {
+  background-color: #1e293b;
+  color: white;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 6px;
+  margin-top: 10px;
+  cursor: pointer;
+}
+
+/* Trailer */
+.section {
+  background-color: #fff;
+  padding: 10px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.section_show {
+  background-color: #fff;
+  padding: 10px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  height: 600px;
+}
+
+#how {
+  margin-top: 0;
+  font-family: "Saira", sans-serif !important;
+  font-optical-sizing: auto;
+  font-size: 1.6em;
+  font-weight: 800;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+  letter-spacing: 1.2px !important;
+}
+
+.trailer {
+
+  width: 100%;
+  aspect-ratio: 16 / 9;
+}
+
+.trailer>iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+
+/* Available Shows */
+.shows {
+  border: 0.5px solid black;
+  font-family: "Ubuntu", sans-serif;
+  font-weight: 300;
+  font-style: normal;
+}
+
+.shows label {
+  display: block;
+  margin-top: 10px;
+}
+
+.shows button {
+  background-color: #1e293b;
+  color: white;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.showls {
+  border: 0.5px solid black;
+  font-family: "Ubuntu", sans-serif;
+  font-weight: 300;
+  width: 400px;
+  font-style: normal;
+}
+
+.showls label {
+  display: block;
+  margin-top: 10px;
+}
+
+.showls button {
+  background-color: #1e293b;
+  color: white;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* Reviews */
+.review-box {
+  margin-bottom: 20px;
+  font-family: "Ubuntu", sans-serif;
+  font-weight: 300;
+  font-style: normal;
+}
+
+.review-box select,
+.review-box textarea {
+  width: 100%;
+  padding: 8px;
+  margin-top: 6px;
+  margin-bottom: 10px;
+}
+
+.review-box button {
+  background-color: #1e293b;
+  color: white;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.review {
+  background-color: #fff;
+  padding: 15px;
+  border-radius: 6px;
+  margin-bottom: 10px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+  font-family: "Ubuntu", sans-serif;
+  font-weight: 300;
+  font-style: normal;
+}
+
+.review .rating {
+  color: goldenrod;
+  float: right;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .movie-card {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .movie-poster {
+    margin-bottom: 15px;
+  }
+}
+
+@media (max-width: 980px) {
+  #nav {
+    background: #1E293B !important;
+    font-family: "Saira", sans-serif;
+    font-size: 1em;
+    font-weight: 300;
+    font-style: normal;
+    font-variation-settings:
+      "wdth" 100;
+  }
+
+  #lists {
+    color: snow !important;
+    margin-bottom: 40px;
+
+  }
+
+  #hero-sec {
+
+    background-color: #1E293B;
+    height: 400px;
+    font-family: "Saira", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 800;
+    font-style: normal;
+    font-variation-settings:
+      "wdth" 100;
+  }
+
+  #hero-head {
+    font-size: 50px;
+    margin-top: 40px;
+  }
+
+  #hero-sub {
+    font-size: 25px;
+  }
+
+
+  .bot {
+    font-size: 0.8rem !important;
+    padding: 1rem 2.5rem;
+    margin-left: 0px !important;
+    border: none;
+    outline: none;
+    border-radius: 0.4rem;
+    cursor: pointer;
+    text-transform: uppercase;
+    background-color: #1f1c1c;
+    color: rgb(255, 254, 254) !important;
+    font-weight: 700;
+    transition: 0.6s;
+    box-shadow: -20px 10px 20px rgba(0, 0, 0, 0.3);
+    text-decoration: none;
+  }
+
+  .bot:active {
+    scale: 0.92;
+  }
+
+  .bot:hover {
+    background: rgb(2, 29, 78);
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.681) 0%, rgba(255, 255, 255, 0.873) 60%) !important;
+    color: rgb(0, 0, 0) !important;
+  }
+
+  /* Movie CSS */
+
+  .movie-card {
+
+    background-color: #000000;
+    border-radius: 10px;
+    box-shadow: -10px 10px 10px rgba(0, 0, 0, 0.1) !important;
+    overflow: hidden;
+    width: 600px;
+    color: #F8FAFC;
+    font-family: 'Inter', sans-serif;
+    margin-left: 30px;
+
+
+  }
+
+  .movie-icon {
+    width: 100%;
+    padding: 5px;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    border-radius: 10px;
+  }
+
+  .movie-details {
+    flex: 1;
+    padding: 20px;
+  }
+
+  .movie-details h2 {
+    margin-top: 0;
+    font-size: 22px;
+    font-family: "Tektur", sans-serif !important;
+    font-optical-sizing: auto;
+    font-weight: 100 !important;
+    font-style: normal;
+    font-variation-settings:
+      "wdth" 100;
+  }
+
+  .movie-details p {
+    margin: 8px 0;
+    font-size: 14px;
+  }
+
+  .rating {
+    color: goldenrod;
+    font-weight: bold;
+  }
+
+  .trailer-btn {
+    display: inline-flex;
+    align-items: center;
+    background-color: #ffeba7;
+    color: #000000;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 8px;
+    margin-top: 10px;
+    text-decoration: none;
+    font-weight: 500;
+  }
+
+  .trailer-btn:hover {
+    background-color: #a5a7a9;
+  }
+
+  .trailer-btn span {
+    margin-left: 8px;
+  }
+
+  .movie-info h2 {
+    margin: 0;
+  }
+
+  .movie-info p {
+    margin: 5px 0;
+  }
+
+  .watch-btn {
+    background-color: #1e293b;
+    color: white;
+    padding: 10px 16px;
+    border: none;
+    border-radius: 6px;
+    margin-top: 10px;
+    cursor: pointer;
+  }
+
+
+}
+
+@media (max-width:824px) {
+
+
+  #hero-sec {
+
+    background-color: #1E293B;
+    height: 350px;
+    font-family: "Saira", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 800;
+    font-style: normal;
+    font-variation-settings:
+      "wdth" 100;
+  }
+
+  #hero-head {
+    font-size: 33px;
+    margin-top: 40px;
+  }
+
+  #hero-sub {
+    font-size: 20px;
+  }
+
+
+  .bot {
+    font-size: 0.6rem !important;
+    padding: 0.7rem 2.0rem;
+    border: none;
+    outline: none;
+    border-radius: 0.4rem;
+    margin-left: 0px !important;
+    cursor: pointer;
+    text-transform: uppercase;
+    background-color: #1f1c1c;
+    color: rgb(255, 254, 254) !important;
+    font-weight: 700;
+    transition: 0.6s;
+    box-shadow: -20px 10px 20px rgba(0, 0, 0, 0.3);
+    text-decoration: none;
+  }
+
+  .bot:active {
+    scale: 0.92;
+  }
+
+  .bot:hover {
+    background: rgb(2, 29, 78);
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.681) 0%, rgba(255, 255, 255, 0.873) 60%) !important;
+    color: rgb(0, 0, 0) !important;
+
+  }
+}
+
+@media (max-width: 768px) {
+  #nav {
+    background: #1E293B !important;
+    font-family: "Saira", sans-serif;
+    font-size: 1em;
+    font-weight: 300;
+    font-style: normal;
+    font-variation-settings:
+      "wdth" 100;
+  }
+
+  #lists {
+    color: snow !important;
+    margin-bottom: 40px;
+
+  }
+
+  #nav-img {
+    height: 70px !important;
+    width: 95px !important;
+  }
+
+  .button {
+    all: unset;
+    cursor: pointer;
+    position: relative;
+    border-radius: 100em;
+    background-color: rgba(0, 0, 0, 0.75);
+    box-shadow:
+      -0.15em -0.15em 0.15em -0.075em rgba(255, 251, 251, 0.25),
+      0.0375em 0.0375em 0.0675em 0 rgba(5, 5, 5, 0.1);
+    font-size: 0.7em;
+  }
+
+  .button::after {
+    content: "";
+    position: absolute;
+    z-index: 0;
+    width: calc(100% + 0.2em);
+    height: calc(100% + 0.2em);
+    top: -0.15em;
+    left: -0.15em;
+    border-radius: inherit;
+    background: linear-gradient(-135deg,
+        rgba(5, 5, 5, 0.5),
+        transparent 20%,
+        transparent 100%);
+    filter: blur(0.0125em);
+    opacity: 0.25;
+    mix-blend-mode: multiply;
+  }
+
+  .button .button-outer {
+    position: relative;
+    z-index: 1;
+    border-radius: inherit;
+    transition: box-shadow 300ms ease;
+    will-change: box-shadow;
+    box-shadow:
+      0 0.05em 0.05em -0.01em rgb(255, 255, 255),
+      0 0.01em 0.01em -0.01em rgba(255, 255, 255, 0.5),
+      0.15em 0.3em 0.1em -0.01em rgba(255, 255, 255, 0.25);
+  }
+
+  .button:hover .button-outer {
+    box-shadow:
+      0 0 0 0 rgb(255, 255, 255),
+      0 0 0 0 rgba(255, 255, 255, 0.5),
+      0 0 0 0 rgba(255, 255, 255, 0.25);
+  }
+
+  .button-inner {
+    --inset: 0.035em;
+    position: relative;
+    z-index: 1;
+    border-radius: inherit;
+    padding: 0.5em 0.9em;
+    background-image: linear-gradient(135deg,
+        rgba(230, 230, 230, 1),
+        rgba(180, 180, 180, 1));
+    transition:
+      box-shadow 300ms ease,
+      clip-path 250ms ease,
+      background-image 250ms ease,
+      transform 250ms ease;
+    will-change: box-shadow, clip-path, background-image, transform;
+    overflow: clip;
+    clip-path: inset(0 0 0 0 round 100em);
+    box-shadow:
+      /* 1 */
+      0 0 0 0 inset rgba(255, 255, 255, 0.1),
+      /* 2 */
+      -0.05em -0.05em 0.05em 0 inset rgba(255, 255, 255, 0.25),
+      /* 3 */
+      0 0 0 0 inset rgba(255, 255, 255, 0.1),
+      /* 4 */
+      0 0 0.05em 0.2em inset rgba(255, 255, 255, 0.25),
+      /* 5 */
+      0.025em 0.05em 0.1em 0 inset rgba(255, 255, 255, 1),
+      /* 6 */
+      0.12em 0.12em 0.12em inset rgba(255, 255, 255, 0.25),
+      /* 7 */
+      -0.075em -0.25em 0.25em 0.1em inset rgba(5, 5, 5, 0.25);
+  }
+
+  .button:hover .button-inner {
+    clip-path: inset(clamp(1px, 0.0625em, 2px) clamp(1px, 0.0625em, 2px) clamp(1px, 0.0625em, 2px) clamp(1px, 0.0625em, 2px) round 100em);
+    box-shadow:
+      /* 1 */
+      0.1em 0.15em 0.05em 0 inset rgba(5, 5, 5, 0.75),
+      /* 2 */
+      -0.025em -0.03em 0.05em 0.025em inset rgba(5, 5, 5, 0.5),
+      /* 3 */
+      0.25em 0.25em 0.2em 0 inset rgba(5, 5, 5, 0.5),
+      /* 4 */
+      0 0 0.05em 0.5em inset rgba(255, 255, 255, 0.15),
+      /* 5 */
+      0 0 0 0 inset rgba(255, 255, 255, 1),
+      /* 6 */
+      0.12em 0.12em 0.12em inset rgba(255, 255, 255, 0.25),
+      /* 7 */
+      -0.075em -0.12em 0.2em 0.1em inset rgba(5, 5, 5, 0.25);
+  }
+
+  .button .button-inner span {
+    position: relative;
+    z-index: 4;
+    letter-spacing: -0.05em;
+    font-weight: 500;
+    color: black;
+    background-image: linear-gradient(135deg,
+        rgba(25, 25, 25, 1),
+        rgba(75, 75, 75, 1));
+    -webkit-background-clip: text;
+    background-clip: text;
+    transition: transform 250ms ease;
+    display: block;
+    will-change: transform;
+    text-shadow: rgba(0, 0, 0, 0.1) 0 0 0.1em;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+  }
+
+  #bold {
+    color: black;
+  }
+
+  .button:hover .button-inner span {
+    transform: scale(0.975);
+  }
+
+  .button:active .button-inner {
+    transform: scale(0.975);
+  }
+
+  /* Movie CSS */
+
+  .movie-card {
+
+    display: flex;
+    background-color: #000000;
+    align-items: stretch;
+    border-radius: 10px;
+    box-shadow: -10px 10px 10px rgba(0, 0, 0, 0.1) !important;
+    overflow: hidden;
+    width: 600px;
+    color: #F8FAFC;
+    font-family: 'Inter', sans-serif;
+
+
+  }
+
+  .movie-icon {
+    width: 230px;
+    padding: 5px;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    border-radius: 10px;
+  }
+
+  .movie-details {
+    flex: 1;
+    padding: 20px;
+  }
+
+  .movie-details h2 {
+    margin-top: 0;
+    font-size: 24px;
+    font-family: "Tektur", sans-serif !important;
+    font-optical-sizing: auto;
+    font-weight: 100 !important;
+    font-style: normal;
+    font-variation-settings:
+      "wdth" 100;
+  }
+
+  .movie-details p {
+    margin: 8px 0;
+  }
+
+  .rating {
+    color: goldenrod;
+    font-weight: bold;
+  }
+
+  .trailer-btn {
+    display: inline-flex;
+    align-items: center;
+    background-color: #ffeba7;
+    color: #000000;
+    padding: 8px 7px;
+    border: none;
+    border-radius: 8px;
+    margin-top: 20px;
+    text-decoration: none;
+    font-weight: 500;
+  }
+
+  .trailer-btn:hover {
+    background-color: #a5a7a9;
+  }
+
+  .trailer-btn span {
+    margin-left: 8px;
+  }
+
+  .movie-info h2 {
+    margin: 0;
+  }
+
+  .movie-info p {
+    margin: 5px 0;
+  }
+
+  .watch-btn {
+    background-color: #1e293b;
+    color: white;
+    padding: 10px 16px;
+    border: none;
+    border-radius: 6px;
+    margin-top: 10px;
+    cursor: pointer;
+  }
+
+}
+
+@media (max-width:431px) {
+
+
+  #hero-sec {
+
+    background-color: #1E293B;
+    height: 260px;
+    font-family: "Saira", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 800;
+    font-style: normal;
+    font-variation-settings:
+      "wdth" 100;
+  }
+
+  #hero-head {
+    font-size: 25px;
+    margin-top: 40px;
+  }
+
+  #hero-sub {
+    font-size: 12px;
+  }
+
+
+  .bot {
+    font-size: 0.5rem !important;
+    padding: 0.4rem 1.3rem;
+    border: none;
+    margin-left: 0px !important;
+    outline: none;
+    border-radius: 0.4rem;
+    cursor: pointer;
+    text-transform: uppercase;
+    background-color: #1f1c1c;
+    color: rgb(255, 254, 254) !important;
+    font-weight: 700;
+    transition: 0.6s;
+    box-shadow: -20px 10px 20px rgba(0, 0, 0, 0.3);
+    text-decoration: none;
+    box-sizing: border-box;
+  }
+
+  .bot:active {
+    scale: 0.92;
+  }
+
+  .bot:hover {
+    background: rgb(2, 29, 78);
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.681) 0%, rgba(255, 255, 255, 0.873) 60%) !important;
+    color: rgb(0, 0, 0) !important;
+
+  }
+
+  #show-heading {
+    text-align: center;
+  }
+
+  #rated-heading {
+    text-align: center;
+  }
+}
+
+@media (max-width:576px) {
+
+  #nav {
+    background: #1E293B !important;
+    font-family: "Saira", sans-serif;
+    font-size: 1em;
+    font-weight: 300;
+    font-style: normal;
+    font-variation-settings:
+      "wdth" 100;
+  }
+
+  #lists {
+    color: snow !important;
+    margin-bottom: 0px !important;
+
+  }
+
+  .button {
+    all: unset;
+    cursor: pointer;
+    position: relative;
+    border-radius: 100em;
+    background-color: rgba(0, 0, 0, 0.75);
+    box-shadow:
+      -0.15em -0.15em 0.15em -0.075em rgba(255, 251, 251, 0.25),
+      0.0375em 0.0375em 0.0675em 0 rgba(5, 5, 5, 0.1);
+    font-size: 0.8em;
+    margin-bottom: 17px !important;
+    margin-top: 8px !important;
+  }
+
+  .button::after {
+    content: "";
+    position: absolute;
+    z-index: 0;
+    width: calc(100% + 0.2em);
+    height: calc(100% + 0.2em);
+    top: -0.15em;
+    left: -0.15em;
+    border-radius: inherit;
+    background: linear-gradient(-135deg,
+        rgba(5, 5, 5, 0.5),
+        transparent 20%,
+        transparent 100%);
+    filter: blur(0.0125em);
+    opacity: 0.25;
+    mix-blend-mode: multiply;
+  }
+
+  .button .button-outer {
+    position: relative;
+    z-index: 1;
+    border-radius: inherit;
+    transition: box-shadow 300ms ease;
+    will-change: box-shadow;
+    box-shadow:
+      0 0.05em 0.05em -0.01em rgb(0, 0, 0),
+      0 0.01em 0.01em -0.01em rgba(0, 0, 0, 0.5),
+      0.15em 0.3em 0.1em -0.01em rgba(0, 0, 0, 0.25);
+  }
+
+  .button:hover .button-outer {
+    box-shadow:
+      0 0 0 0 rgb(0, 0, 0),
+      0 0 0 0 rgba(0, 0, 0, 0.5),
+      0 0 0 0 rgba(0, 0, 0, 0.25);
+  }
+
+  .button-inner {
+    --inset: 0.035em;
+    position: relative;
+    z-index: 1;
+    border-radius: inherit;
+    padding: 0.5em 0.9em;
+    background-image: linear-gradient(135deg,
+        rgba(230, 230, 230, 1),
+        rgba(180, 180, 180, 1));
+    transition:
+      box-shadow 300ms ease,
+      clip-path 250ms ease,
+      background-image 250ms ease,
+      transform 250ms ease;
+    will-change: box-shadow, clip-path, background-image, transform;
+    overflow: clip;
+    clip-path: inset(0 0 0 0 round 100em);
+    box-shadow:
+      /* 1 */
+      0 0 0 0 inset rgba(255, 255, 255, 0.1),
+      /* 2 */
+      -0.05em -0.05em 0.05em 0 inset rgba(255, 255, 255, 0.25),
+      /* 3 */
+      0 0 0 0 inset rgba(255, 255, 255, 0.1),
+      /* 4 */
+      0 0 0.05em 0.2em inset rgba(255, 255, 255, 0.25),
+      /* 5 */
+      0.025em 0.05em 0.1em 0 inset rgba(255, 255, 255, 1),
+      /* 6 */
+      0.12em 0.12em 0.12em inset rgba(255, 255, 255, 0.25),
+      /* 7 */
+      -0.075em -0.25em 0.25em 0.1em inset rgba(5, 5, 5, 0.25);
+  }
+
+  .button:hover .button-inner {
+    clip-path: inset(clamp(1px, 0.0625em, 2px) clamp(1px, 0.0625em, 2px) clamp(1px, 0.0625em, 2px) clamp(1px, 0.0625em, 2px) round 100em);
+    box-shadow:
+      /* 1 */
+      0.1em 0.15em 0.05em 0 inset rgba(5, 5, 5, 0.75),
+      /* 2 */
+      -0.025em -0.03em 0.05em 0.025em inset rgba(5, 5, 5, 0.5),
+      /* 3 */
+      0.25em 0.25em 0.2em 0 inset rgba(5, 5, 5, 0.5),
+      /* 4 */
+      0 0 0.05em 0.5em inset rgba(255, 255, 255, 0.15),
+      /* 5 */
+      0 0 0 0 inset rgba(255, 255, 255, 1),
+      /* 6 */
+      0.12em 0.12em 0.12em inset rgba(255, 255, 255, 0.25),
+      /* 7 */
+      -0.075em -0.12em 0.2em 0.1em inset rgba(5, 5, 5, 0.25);
+  }
+
+  .button .button-inner span {
+    position: relative;
+    z-index: 4;
+    letter-spacing: -0.05em;
+    font-weight: 500;
+    color: black;
+    background-image: linear-gradient(135deg,
+        rgba(25, 25, 25, 1),
+        rgba(75, 75, 75, 1));
+    -webkit-background-clip: text;
+    background-clip: text;
+    transition: transform 250ms ease;
+    display: block;
+    will-change: transform;
+    text-shadow: rgba(0, 0, 0, 0.1) 0 0 0.1em;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+  }
+
+  #bold {
+    color: black;
+  }
+
+  .log-list {
+    padding-left: 5px !important;
+  }
+
+  .button:hover .button-inner span {
+    transform: scale(0.975);
+  }
+
+  .button:active .button-inner {
+    transform: scale(0.975);
+  }
+
+  .navbar-toggler {
+    width: 40px;
+    height: 30px;
+    position: relative;
+    border: none !important;
+    background: transparent;
+    z-index: 1001;
+  }
+
+  .navbar-toggler .line {
+    display: block;
+    height: 3px;
+    width: 100%;
+    background-color: white !important;
+    position: absolute;
+    left: 0;
+    transition: all 0.3s ease;
+    border-radius: 5px;
+  }
+
+  .navbar-toggler .top {
+    top: 0;
+  }
+
+  .navbar-toggler .middle {
+    top: 13px;
+  }
+
+  .navbar-toggler .bottom {
+    bottom: 0;
+  }
+
+  .navbar-toggler.active .top {
+    transform: rotate(45deg);
+    top: 13px;
+  }
+
+  .navbar-toggler.active .middle {
+    opacity: 0;
+  }
+
+  .navbar-toggler.active .bottom {
+    transform: rotate(-45deg);
+    bottom: 13px;
+  }
+
+  /* Movie CSS */
+
+  .movie-card {
+
+    background-color: #000000;
+    border-radius: 10px;
+    box-shadow: -10px 10px 10px rgba(0, 0, 0, 0.1) !important;
+    overflow: hidden;
+    width: 600px;
+    color: #F8FAFC;
+    font-family: 'Inter', sans-serif;
+
+
+  }
+
+  .movie-icon {
+    width: 100%;
+    padding: 5px;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    border-radius: 10px;
+  }
+
+  .movie-details {
+    flex: 1;
+    padding: 20px;
+  }
+
+  .movie-details h2 {
+    margin-top: 0;
+    font-size: 22px;
+    font-family: "Tektur", sans-serif !important;
+    font-optical-sizing: auto;
+    font-weight: 100 !important;
+    font-style: normal;
+    font-variation-settings:
+      "wdth" 100;
+  }
+
+  .movie-details p {
+    margin: 8px 0;
+    font-size: 14px;
+  }
+
+  .rating {
+    color: goldenrod;
+    font-weight: bold;
+  }
+
+  .trailer-btn {
+    display: inline-flex;
+    align-items: center;
+    background-color: #ffeba7;
+    color: #000000;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 8px;
+    margin-top: 10px;
+    text-decoration: none;
+    font-weight: 500;
+  }
+
+  .trailer-btn:hover {
+    background-color: #a5a7a9;
+  }
+
+  .trailer-btn span {
+    margin-left: 8px;
+  }
+
+  .movie-info h2 {
+    margin: 0;
+  }
+
+  .movie-info p {
+    margin: 5px 0;
+  }
+
+  .watch-btn {
+    background-color: #1e293b;
+    color: white;
+    padding: 10px 16px;
+    border: none;
+    border-radius: 6px;
+    margin-top: 10px;
+    cursor: pointer;
+  }
+
+
+}
+
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 999;
+  left: 0;
+  top: 0;
+  width: 100vw;
+  height: 100vh;
+  overflow: auto;
+  background-color: rgba(0, 0, 0, 0.9);
+}
+
+.modal-content {
+  display: block;
+  margin: auto;
+  max-width: 50%;
+  max-height: 80%;
+  margin-top: 5%;
+}
+
+.close-btn {
+  position: absolute;
+  top: 20px;
+  right: 40px;
+  color: white;
+  font-size: 40px;
+  font-weight: bold;
+  cursor: pointer;
+  z-index: 1000;
+}
+
+.fancy {
+  background-color: transparent;
+  border: 2px solid #000;
+  border-radius: 0;
+  color: #fff;
+  cursor: pointer;
+  display: block;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  margin: 0;
+  outline: none;
+  overflow: visible;
+  padding: 1.25em 2em;
+  position: relative;
+  text-align: center;
+  text-decoration: none;
+  text-transform: none;
+  transition: all 0.3s ease-in-out;
+  user-select: none;
+  font-size: 10px;
+}
+
+.fancy_button {
+  background-color: transparent;
+  border: 2px solid #d1aeae;
+  border-radius: 0;
+  color: #fff;
+  cursor: pointer;
+  display: block;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  margin: 0;
+  outline: none;
+  overflow: visible;
+  padding: 1.25em 2em;
+  position: relative;
+  text-align: center;
+  text-decoration: none;
+  text-transform: none;
+  transition: all 0.3s ease-in-out;
+  user-select: none;
+  font-size: 10px;
+}
+
+.fancy::before {
+  content: " ";
+  width: 1.5625rem;
+  height: 2px;
+  background: black;
+  top: 50%;
+  left: 1.5em;
+  position: absolute;
+  transform: translateY(-50%);
+  transform-origin: center;
+  transition: background 0.3s linear, width 0.3s linear;
+}
+
+.fancy .text {
+  font-size: 1.125em;
+  line-height: 1.33333em;
+  padding-left: 2em;
+  display: block;
+  text-align: left;
+  transition: all 0.3s ease-in-out;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: black;
+}
+
+.fancy .top-key {
+  height: 2px;
+  width: 1.5625rem;
+  top: -2px;
+  left: 0.625rem;
+  position: absolute;
+  background: #e8e8e8;
+  transition: width 0.5s ease-out, left 0.3s ease-out;
+}
+
+.fancy .bottom-key-1 {
+  height: 2px;
+  width: 1.5625rem;
+  right: 1.875rem;
+  bottom: -2px;
+  position: absolute;
+  background: #e8e8e8;
+  transition: width 0.5s ease-out, right 0.3s ease-out;
+}
+
+.fancy .bottom-key-2 {
+  height: 2px;
+  width: 0.625rem;
+  right: 0.625rem;
+  bottom: -2px;
+  position: absolute;
+  background: #e8e8e8;
+  transition: width 0.5s ease-out, right 0.3s ease-out;
+}
+
+.fancy:hover {
+  color: white;
+  background: black;
+}
+
+.fancy:hover::before {
+  width: 0.9375rem;
+  background: white;
+}
+
+.fancy:hover .text {
+  color: white;
+  padding-left: 1.5em;
+}
+
+.fancy:hover .top-key {
+  left: -2px;
+  width: 0px;
+}
+
+.fancy:hover .bottom-key-1,
+.fancy:hover .bottom-key-2 {
+  right: 0;
+  width: 0;
+}
+
+
+#solo {
+  background: white;
+  background: radial-gradient(120% 150% at 50% 10%, #fff 40%, #1E293B 100%);
+  z-index: -10;
+}
+
+.check {
+  width: 100%;
+  height: 150px;
+  background: #ffffff;
+  background-image: radial-gradient(4px 100px at 0px 235px, #1e293b, #0000),
+    radial-gradient(4px 100px at 300px 235px, #1e293b, #0000),
+    radial-gradient(1.5px 1.5px at 150px 117.5px, #1e293b 100%, #0000 150%),
+    radial-gradient(4px 100px at 0px 252px, #1e293b, #0000),
+    radial-gradient(4px 100px at 300px 252px, #1e293b, #0000),
+    radial-gradient(1.5px 1.5px at 150px 126px, #1e293b 100%, #0000 150%),
+    radial-gradient(4px 100px at 0px 150px, #1e293b, #0000),
+    radial-gradient(4px 100px at 300px 150px, #1e293b, #0000),
+    radial-gradient(1.5px 1.5px at 150px 75px, #1e293b 100%, #0000 150%),
+    radial-gradient(4px 100px at 0px 253px, #1e293b, #0000),
+    radial-gradient(4px 100px at 300px 253px, #1e293b, #0000),
+    radial-gradient(1.5px 1.5px at 150px 126.5px, #1e293b 100%, #0000 150%),
+    radial-gradient(4px 100px at 0px 204px, #1e293b, #0000),
+    radial-gradient(4px 100px at 300px 204px, #1e293b, #0000),
+    radial-gradient(1.5px 1.5px at 150px 102px, #1e293b 100%, #0000 150%),
+    radial-gradient(4px 100px at 0px 134px, #1e293b, #0000),
+    radial-gradient(4px 100px at 300px 134px, #1e293b, #0000),
+    radial-gradient(1.5px 1.5px at 150px 67px, #1e293b 100%, #0000 150%),
+    radial-gradient(4px 100px at 0px 179px, #1e293b, #0000),
+    radial-gradient(4px 100px at 300px 179px, #1e293b, #0000),
+    radial-gradient(1.5px 1.5px at 150px 89.5px, #1e293b 100%, #0000 150%),
+    radial-gradient(4px 100px at 0px 299px, #1e293b, #0000),
+    radial-gradient(4px 100px at 300px 299px, #1e293b, #0000),
+    radial-gradient(1.5px 1.5px at 150px 149.5px, #1e293b 100%, #0000 150%),
+    radial-gradient(4px 100px at 0px 215px, #1e293b, #0000),
+    radial-gradient(4px 100px at 300px 215px, #1e293b, #0000),
+    radial-gradient(1.5px 1.5px at 150px 107.5px, #1e293b 100%, #0000 150%),
+    radial-gradient(4px 100px at 0px 281px, #1e293b, #0000),
+    radial-gradient(4px 100px at 300px 281px, #1e293b, #0000),
+    radial-gradient(1.5px 1.5px at 150px 140.5px, #1e293b 100%, #0000 150%),
+    radial-gradient(4px 100px at 0px 158px, #1e293b, #0000),
+    radial-gradient(4px 100px at 300px 158px, #1e293b, #0000),
+    radial-gradient(1.5px 1.5px at 150px 79px, #1e293b 100%, #0000 150%),
+    radial-gradient(4px 100px at 0px 210px, #1e293b, #0000),
+    radial-gradient(4px 100px at 300px 210px, #1e293b, #0000),
+    radial-gradient(1.5px 1.5px at 150px 105px, #1e293b 100%, #0000 150%);
+  background-size:
+    300px 235px,
+    300px 235px,
+    300px 235px,
+    300px 252px,
+    300px 252px,
+    300px 252px,
+    300px 150px,
+    300px 150px,
+    300px 150px,
+    300px 253px,
+    300px 253px,
+    300px 253px,
+    300px 204px,
+    300px 204px,
+    300px 204px,
+    300px 134px,
+    300px 134px,
+    300px 134px,
+    300px 179px,
+    300px 179px,
+    300px 179px,
+    300px 299px,
+    300px 299px,
+    300px 299px,
+    300px 215px,
+    300px 215px,
+    300px 215px,
+    300px 281px,
+    300px 281px,
+    300px 281px,
+    300px 158px,
+    300px 158px,
+    300px 158px,
+    300px 210px,
+    300px 210px,
+    300px 210px;
+  animation: hi 150s linear infinite;
+}
+
+@keyframes hi {
+  0% {
+    background-position:
+      0px 220px,
+      3px 220px,
+      151.5px 337.5px,
+      25px 24px,
+      28px 24px,
+      176.5px 150px,
+      50px 16px,
+      53px 16px,
+      201.5px 91px,
+      75px 224px,
+      78px 224px,
+      226.5px 350.5px,
+      100px 19px,
+      103px 19px,
+      251.5px 121px,
+      125px 120px,
+      128px 120px,
+      276.5px 187px,
+      150px 31px,
+      153px 31px,
+      301.5px 120.5px,
+      175px 235px,
+      178px 235px,
+      326.5px 384.5px,
+      200px 121px,
+      203px 121px,
+      351.5px 228.5px,
+      225px 224px,
+      228px 224px,
+      376.5px 364.5px,
+      250px 26px,
+      253px 26px,
+      401.5px 105px,
+      275px 75px,
+      278px 75px,
+      426.5px 180px;
+  }
+
+  to {
+    background-position:
+      0px 6800px,
+      3px 6800px,
+      151.5px 6917.5px,
+      25px 13632px,
+      28px 13632px,
+      176.5px 13758px,
+      50px 5416px,
+      53px 5416px,
+      201.5px 5491px,
+      75px 17175px,
+      78px 17175px,
+      226.5px 17301.5px,
+      100px 5119px,
+      103px 5119px,
+      251.5px 5221px,
+      125px 8428px,
+      128px 8428px,
+      276.5px 8495px,
+      150px 9876px,
+      153px 9876px,
+      301.5px 9965.5px,
+      175px 13391px,
+      178px 13391px,
+      326.5px 13540.5px,
+      200px 14741px,
+      203px 14741px,
+      351.5px 14848.5px,
+      225px 18770px,
+      228px 18770px,
+      376.5px 18910.5px,
+      250px 5082px,
+      253px 5082px,
+      401.5px 5161px,
+      275px 6375px,
+      278px 6375px,
+      426.5px 6480px;
+  }
+}
+
+@media (max-width: 769px) {
+  /* Movie CSS */
+
+  .movie-card {
+
+    background-color: #000000;
+    border-radius: 10px;
+    box-shadow: -10px 10px 10px rgba(0, 0, 0, 0.1) !important;
+    overflow: hidden;
+    width: 600px;
+    color: #F8FAFC;
+    font-family: 'Inter', sans-serif;
+    margin-left: 0 !important;
+
+
+  }
+
+  .movie-icon {
+    width: 100%;
+    padding: 5px;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    border-radius: 10px;
+  }
+
+  .movie-details {
+    flex: 1;
+    padding: 20px;
+  }
+
+  .movie-details h2 {
+    margin-top: 0;
+    font-size: 22px;
+    font-family: "Tektur", sans-serif !important;
+    font-optical-sizing: auto;
+    font-weight: 100 !important;
+    font-style: normal;
+    font-variation-settings:
+      "wdth" 100;
+  }
+
+  .movie-details p {
+    margin: 8px 0;
+    font-size: 14px;
+  }
+
+  .rating {
+    color: goldenrod;
+    font-weight: bold;
+  }
+
+  .trailer-btn {
+    display: inline-flex;
+    align-items: center;
+    background-color: #ffeba7;
+    color: #000000;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 8px;
+    margin-top: 10px;
+    text-decoration: none;
+    font-weight: 500;
+  }
+
+  .trailer-btn:hover {
+    background-color: #a5a7a9;
+  }
+
+  .trailer-btn span {
+    margin-left: 8px;
+  }
+
+  .movie-info h2 {
+    margin: 0;
+  }
+
+  .movie-info p {
+    margin: 5px 0;
+  }
+
+  .watch-btn {
+    background-color: #1e293b;
+    color: white;
+    padding: 10px 16px;
+    border: none;
+    border-radius: 6px;
+    margin-top: 10px;
+    cursor: pointer;
+  }
+
+}
+
+@media (max-width:1180px) {
+  .check {
+    width: 100%;
+    height: 260px;
+    background: #ffffff;
+    background-image: radial-gradient(4px 100px at 0px 235px, #1e293b, #0000),
+      radial-gradient(4px 100px at 300px 235px, #1e293b, #0000),
+      radial-gradient(1.5px 1.5px at 150px 117.5px, #1e293b 100%, #0000 150%),
+      radial-gradient(4px 100px at 0px 252px, #1e293b, #0000),
+      radial-gradient(4px 100px at 300px 252px, #1e293b, #0000),
+      radial-gradient(1.5px 1.5px at 150px 126px, #1e293b 100%, #0000 150%),
+      radial-gradient(4px 100px at 0px 150px, #1e293b, #0000),
+      radial-gradient(4px 100px at 300px 150px, #1e293b, #0000),
+      radial-gradient(1.5px 1.5px at 150px 75px, #1e293b 100%, #0000 150%),
+      radial-gradient(4px 100px at 0px 253px, #1e293b, #0000),
+      radial-gradient(4px 100px at 300px 253px, #1e293b, #0000),
+      radial-gradient(1.5px 1.5px at 150px 126.5px, #1e293b 100%, #0000 150%),
+      radial-gradient(4px 100px at 0px 204px, #1e293b, #0000),
+      radial-gradient(4px 100px at 300px 204px, #1e293b, #0000),
+      radial-gradient(1.5px 1.5px at 150px 102px, #1e293b 100%, #0000 150%),
+      radial-gradient(4px 100px at 0px 134px, #1e293b, #0000),
+      radial-gradient(4px 100px at 300px 134px, #1e293b, #0000),
+      radial-gradient(1.5px 1.5px at 150px 67px, #1e293b 100%, #0000 150%),
+      radial-gradient(4px 100px at 0px 179px, #1e293b, #0000),
+      radial-gradient(4px 100px at 300px 179px, #1e293b, #0000),
+      radial-gradient(1.5px 1.5px at 150px 89.5px, #1e293b 100%, #0000 150%),
+      radial-gradient(4px 100px at 0px 299px, #1e293b, #0000),
+      radial-gradient(4px 100px at 300px 299px, #1e293b, #0000),
+      radial-gradient(1.5px 1.5px at 150px 149.5px, #1e293b 100%, #0000 150%),
+      radial-gradient(4px 100px at 0px 215px, #1e293b, #0000),
+      radial-gradient(4px 100px at 300px 215px, #1e293b, #0000),
+      radial-gradient(1.5px 1.5px at 150px 107.5px, #1e293b 100%, #0000 150%),
+      radial-gradient(4px 100px at 0px 281px, #1e293b, #0000),
+      radial-gradient(4px 100px at 300px 281px, #1e293b, #0000),
+      radial-gradient(1.5px 1.5px at 150px 140.5px, #1e293b 100%, #0000 150%),
+      radial-gradient(4px 100px at 0px 158px, #1e293b, #0000),
+      radial-gradient(4px 100px at 300px 158px, #1e293b, #0000),
+      radial-gradient(1.5px 1.5px at 150px 79px, #1e293b 100%, #0000 150%),
+      radial-gradient(4px 100px at 0px 210px, #1e293b, #0000),
+      radial-gradient(4px 100px at 300px 210px, #1e293b, #0000),
+      radial-gradient(1.5px 1.5px at 150px 105px, #1e293b 100%, #0000 150%);
+    background-size:
+      300px 235px,
+      300px 235px,
+      300px 235px,
+      300px 252px,
+      300px 252px,
+      300px 252px,
+      300px 150px,
+      300px 150px,
+      300px 150px,
+      300px 253px,
+      300px 253px,
+      300px 253px,
+      300px 204px,
+      300px 204px,
+      300px 204px,
+      300px 134px,
+      300px 134px,
+      300px 134px,
+      300px 179px,
+      300px 179px,
+      300px 179px,
+      300px 299px,
+      300px 299px,
+      300px 299px,
+      300px 215px,
+      300px 215px,
+      300px 215px,
+      300px 281px,
+      300px 281px,
+      300px 281px,
+      300px 158px,
+      300px 158px,
+      300px 158px,
+      300px 210px,
+      300px 210px,
+      300px 210px;
+    animation: hi 150s linear infinite;
+  }
+
+  @keyframes hi {
+    0% {
+      background-position:
+        0px 220px,
+        3px 220px,
+        151.5px 337.5px,
+        25px 24px,
+        28px 24px,
+        176.5px 150px,
+        50px 16px,
+        53px 16px,
+        201.5px 91px,
+        75px 224px,
+        78px 224px,
+        226.5px 350.5px,
+        100px 19px,
+        103px 19px,
+        251.5px 121px,
+        125px 120px,
+        128px 120px,
+        276.5px 187px,
+        150px 31px,
+        153px 31px,
+        301.5px 120.5px,
+        175px 235px,
+        178px 235px,
+        326.5px 384.5px,
+        200px 121px,
+        203px 121px,
+        351.5px 228.5px,
+        225px 224px,
+        228px 224px,
+        376.5px 364.5px,
+        250px 26px,
+        253px 26px,
+        401.5px 105px,
+        275px 75px,
+        278px 75px,
+        426.5px 180px;
+    }
+
+    to {
+      background-position:
+        0px 6800px,
+        3px 6800px,
+        151.5px 6917.5px,
+        25px 13632px,
+        28px 13632px,
+        176.5px 13758px,
+        50px 5416px,
+        53px 5416px,
+        201.5px 5491px,
+        75px 17175px,
+        78px 17175px,
+        226.5px 17301.5px,
+        100px 5119px,
+        103px 5119px,
+        251.5px 5221px,
+        125px 8428px,
+        128px 8428px,
+        276.5px 8495px,
+        150px 9876px,
+        153px 9876px,
+        301.5px 9965.5px,
+        175px 13391px,
+        178px 13391px,
+        326.5px 13540.5px,
+        200px 14741px,
+        203px 14741px,
+        351.5px 14848.5px,
+        225px 18770px,
+        228px 18770px,
+        376.5px 18910.5px,
+        250px 5082px,
+        253px 5082px,
+        401.5px 5161px,
+        275px 6375px,
+        278px 6375px,
+        426.5px 6480px;
+    }
+  }
+}
+
+@media (max-width:822px) {
+  .check {
+    width: 100%;
+    height: 280px;
+    background: #ffffff;
+    background-image: radial-gradient(4px 100px at 0px 235px, #1e293b, #0000),
+      radial-gradient(4px 100px at 300px 235px, #1e293b, #0000),
+      radial-gradient(1.5px 1.5px at 150px 117.5px, #1e293b 100%, #0000 150%),
+      radial-gradient(4px 100px at 0px 252px, #1e293b, #0000),
+      radial-gradient(4px 100px at 300px 252px, #1e293b, #0000),
+      radial-gradient(1.5px 1.5px at 150px 126px, #1e293b 100%, #0000 150%),
+      radial-gradient(4px 100px at 0px 150px, #1e293b, #0000),
+      radial-gradient(4px 100px at 300px 150px, #1e293b, #0000),
+      radial-gradient(1.5px 1.5px at 150px 75px, #1e293b 100%, #0000 150%),
+      radial-gradient(4px 100px at 0px 253px, #1e293b, #0000),
+      radial-gradient(4px 100px at 300px 253px, #1e293b, #0000),
+      radial-gradient(1.5px 1.5px at 150px 126.5px, #1e293b 100%, #0000 150%),
+      radial-gradient(4px 100px at 0px 204px, #1e293b, #0000),
+      radial-gradient(4px 100px at 300px 204px, #1e293b, #0000),
+      radial-gradient(1.5px 1.5px at 150px 102px, #1e293b 100%, #0000 150%),
+      radial-gradient(4px 100px at 0px 134px, #1e293b, #0000),
+      radial-gradient(4px 100px at 300px 134px, #1e293b, #0000),
+      radial-gradient(1.5px 1.5px at 150px 67px, #1e293b 100%, #0000 150%),
+      radial-gradient(4px 100px at 0px 179px, #1e293b, #0000),
+      radial-gradient(4px 100px at 300px 179px, #1e293b, #0000),
+      radial-gradient(1.5px 1.5px at 150px 89.5px, #1e293b 100%, #0000 150%),
+      radial-gradient(4px 100px at 0px 299px, #1e293b, #0000),
+      radial-gradient(4px 100px at 300px 299px, #1e293b, #0000),
+      radial-gradient(1.5px 1.5px at 150px 149.5px, #1e293b 100%, #0000 150%),
+      radial-gradient(4px 100px at 0px 215px, #1e293b, #0000),
+      radial-gradient(4px 100px at 300px 215px, #1e293b, #0000),
+      radial-gradient(1.5px 1.5px at 150px 107.5px, #1e293b 100%, #0000 150%),
+      radial-gradient(4px 100px at 0px 281px, #1e293b, #0000),
+      radial-gradient(4px 100px at 300px 281px, #1e293b, #0000),
+      radial-gradient(1.5px 1.5px at 150px 140.5px, #1e293b 100%, #0000 150%),
+      radial-gradient(4px 100px at 0px 158px, #1e293b, #0000),
+      radial-gradient(4px 100px at 300px 158px, #1e293b, #0000),
+      radial-gradient(1.5px 1.5px at 150px 79px, #1e293b 100%, #0000 150%),
+      radial-gradient(4px 100px at 0px 210px, #1e293b, #0000),
+      radial-gradient(4px 100px at 300px 210px, #1e293b, #0000),
+      radial-gradient(1.5px 1.5px at 150px 105px, #1e293b 100%, #0000 150%);
+    background-size:
+      300px 235px,
+      300px 235px,
+      300px 235px,
+      300px 252px,
+      300px 252px,
+      300px 252px,
+      300px 150px,
+      300px 150px,
+      300px 150px,
+      300px 253px,
+      300px 253px,
+      300px 253px,
+      300px 204px,
+      300px 204px,
+      300px 204px,
+      300px 134px,
+      300px 134px,
+      300px 134px,
+      300px 179px,
+      300px 179px,
+      300px 179px,
+      300px 299px,
+      300px 299px,
+      300px 299px,
+      300px 215px,
+      300px 215px,
+      300px 215px,
+      300px 281px,
+      300px 281px,
+      300px 281px,
+      300px 158px,
+      300px 158px,
+      300px 158px,
+      300px 210px,
+      300px 210px,
+      300px 210px;
+    animation: hi 150s linear infinite;
+  }
+
+  @keyframes hi {
+    0% {
+      background-position:
+        0px 220px,
+        3px 220px,
+        151.5px 337.5px,
+        25px 24px,
+        28px 24px,
+        176.5px 150px,
+        50px 16px,
+        53px 16px,
+        201.5px 91px,
+        75px 224px,
+        78px 224px,
+        226.5px 350.5px,
+        100px 19px,
+        103px 19px,
+        251.5px 121px,
+        125px 120px,
+        128px 120px,
+        276.5px 187px,
+        150px 31px,
+        153px 31px,
+        301.5px 120.5px,
+        175px 235px,
+        178px 235px,
+        326.5px 384.5px,
+        200px 121px,
+        203px 121px,
+        351.5px 228.5px,
+        225px 224px,
+        228px 224px,
+        376.5px 364.5px,
+        250px 26px,
+        253px 26px,
+        401.5px 105px,
+        275px 75px,
+        278px 75px,
+        426.5px 180px;
+    }
+
+    to {
+      background-position:
+        0px 6800px,
+        3px 6800px,
+        151.5px 6917.5px,
+        25px 13632px,
+        28px 13632px,
+        176.5px 13758px,
+        50px 5416px,
+        53px 5416px,
+        201.5px 5491px,
+        75px 17175px,
+        78px 17175px,
+        226.5px 17301.5px,
+        100px 5119px,
+        103px 5119px,
+        251.5px 5221px,
+        125px 8428px,
+        128px 8428px,
+        276.5px 8495px,
+        150px 9876px,
+        153px 9876px,
+        301.5px 9965.5px,
+        175px 13391px,
+        178px 13391px,
+        326.5px 13540.5px,
+        200px 14741px,
+        203px 14741px,
+        351.5px 14848.5px,
+        225px 18770px,
+        228px 18770px,
+        376.5px 18910.5px,
+        250px 5082px,
+        253px 5082px,
+        401.5px 5161px,
+        275px 6375px,
+        278px 6375px,
+        426.5px 6480px;
+    }
+  }
+}
+
+@media (max-width:578px) {
+  .check {
+    width: 100%;
+    height: 400px;
+    background: #ffffff;
+    background-image: radial-gradient(4px 100px at 0px 235px, #1e293b, #0000),
+      radial-gradient(4px 100px at 300px 235px, #1e293b, #0000),
+      radial-gradient(1.5px 1.5px at 150px 117.5px, #1e293b 100%, #0000 150%),
+      radial-gradient(4px 100px at 0px 252px, #1e293b, #0000),
+      radial-gradient(4px 100px at 300px 252px, #1e293b, #0000),
+      radial-gradient(1.5px 1.5px at 150px 126px, #1e293b 100%, #0000 150%),
+      radial-gradient(4px 100px at 0px 150px, #1e293b, #0000),
+      radial-gradient(4px 100px at 300px 150px, #1e293b, #0000),
+      radial-gradient(1.5px 1.5px at 150px 75px, #1e293b 100%, #0000 150%),
+      radial-gradient(4px 100px at 0px 253px, #1e293b, #0000),
+      radial-gradient(4px 100px at 300px 253px, #1e293b, #0000),
+      radial-gradient(1.5px 1.5px at 150px 126.5px, #1e293b 100%, #0000 150%),
+      radial-gradient(4px 100px at 0px 204px, #1e293b, #0000),
+      radial-gradient(4px 100px at 300px 204px, #1e293b, #0000),
+      radial-gradient(1.5px 1.5px at 150px 102px, #1e293b 100%, #0000 150%),
+      radial-gradient(4px 100px at 0px 134px, #1e293b, #0000),
+      radial-gradient(4px 100px at 300px 134px, #1e293b, #0000),
+      radial-gradient(1.5px 1.5px at 150px 67px, #1e293b 100%, #0000 150%),
+      radial-gradient(4px 100px at 0px 179px, #1e293b, #0000),
+      radial-gradient(4px 100px at 300px 179px, #1e293b, #0000),
+      radial-gradient(1.5px 1.5px at 150px 89.5px, #1e293b 100%, #0000 150%),
+      radial-gradient(4px 100px at 0px 299px, #1e293b, #0000),
+      radial-gradient(4px 100px at 300px 299px, #1e293b, #0000),
+      radial-gradient(1.5px 1.5px at 150px 149.5px, #1e293b 100%, #0000 150%),
+      radial-gradient(4px 100px at 0px 215px, #1e293b, #0000),
+      radial-gradient(4px 100px at 300px 215px, #1e293b, #0000),
+      radial-gradient(1.5px 1.5px at 150px 107.5px, #1e293b 100%, #0000 150%),
+      radial-gradient(4px 100px at 0px 281px, #1e293b, #0000),
+      radial-gradient(4px 100px at 300px 281px, #1e293b, #0000),
+      radial-gradient(1.5px 1.5px at 150px 140.5px, #1e293b 100%, #0000 150%),
+      radial-gradient(4px 100px at 0px 158px, #1e293b, #0000),
+      radial-gradient(4px 100px at 300px 158px, #1e293b, #0000),
+      radial-gradient(1.5px 1.5px at 150px 79px, #1e293b 100%, #0000 150%),
+      radial-gradient(4px 100px at 0px 210px, #1e293b, #0000),
+      radial-gradient(4px 100px at 300px 210px, #1e293b, #0000),
+      radial-gradient(1.5px 1.5px at 150px 105px, #1e293b 100%, #0000 150%);
+    background-size:
+      300px 235px,
+      300px 235px,
+      300px 235px,
+      300px 252px,
+      300px 252px,
+      300px 252px,
+      300px 150px,
+      300px 150px,
+      300px 150px,
+      300px 253px,
+      300px 253px,
+      300px 253px,
+      300px 204px,
+      300px 204px,
+      300px 204px,
+      300px 134px,
+      300px 134px,
+      300px 134px,
+      300px 179px,
+      300px 179px,
+      300px 179px,
+      300px 299px,
+      300px 299px,
+      300px 299px,
+      300px 215px,
+      300px 215px,
+      300px 215px,
+      300px 281px,
+      300px 281px,
+      300px 281px,
+      300px 158px,
+      300px 158px,
+      300px 158px,
+      300px 210px,
+      300px 210px,
+      300px 210px;
+    animation: hi 150s linear infinite;
+  }
+
+  @keyframes hi {
+    0% {
+      background-position:
+        0px 220px,
+        3px 220px,
+        151.5px 337.5px,
+        25px 24px,
+        28px 24px,
+        176.5px 150px,
+        50px 16px,
+        53px 16px,
+        201.5px 91px,
+        75px 224px,
+        78px 224px,
+        226.5px 350.5px,
+        100px 19px,
+        103px 19px,
+        251.5px 121px,
+        125px 120px,
+        128px 120px,
+        276.5px 187px,
+        150px 31px,
+        153px 31px,
+        301.5px 120.5px,
+        175px 235px,
+        178px 235px,
+        326.5px 384.5px,
+        200px 121px,
+        203px 121px,
+        351.5px 228.5px,
+        225px 224px,
+        228px 224px,
+        376.5px 364.5px,
+        250px 26px,
+        253px 26px,
+        401.5px 105px,
+        275px 75px,
+        278px 75px,
+        426.5px 180px;
+    }
+
+    to {
+      background-position:
+        0px 6800px,
+        3px 6800px,
+        151.5px 6917.5px,
+        25px 13632px,
+        28px 13632px,
+        176.5px 13758px,
+        50px 5416px,
+        53px 5416px,
+        201.5px 5491px,
+        75px 17175px,
+        78px 17175px,
+        226.5px 17301.5px,
+        100px 5119px,
+        103px 5119px,
+        251.5px 5221px,
+        125px 8428px,
+        128px 8428px,
+        276.5px 8495px,
+        150px 9876px,
+        153px 9876px,
+        301.5px 9965.5px,
+        175px 13391px,
+        178px 13391px,
+        326.5px 13540.5px,
+        200px 14741px,
+        203px 14741px,
+        351.5px 14848.5px,
+        225px 18770px,
+        228px 18770px,
+        376.5px 18910.5px,
+        250px 5082px,
+        253px 5082px,
+        401.5px 5161px,
+        275px 6375px,
+        278px 6375px,
+        426.5px 6480px;
+    }
+  }
+}
+
+
+@media (max-width:920px) and (min-width:600px) {
+
+  .check {
+    width: 100%;
+    height: 740px;
+    background: #ffffff;
+    background-image: radial-gradient(4px 100px at 0px 235px, #1e293b, #0000),
+      radial-gradient(4px 100px at 300px 235px, #1e293b, #0000),
+      radial-gradient(1.5px 1.5px at 150px 117.5px, #1e293b 100%, #0000 150%),
+      radial-gradient(4px 100px at 0px 252px, #1e293b, #0000),
+      radial-gradient(4px 100px at 300px 252px, #1e293b, #0000),
+      radial-gradient(1.5px 1.5px at 150px 126px, #1e293b 100%, #0000 150%),
+      radial-gradient(4px 100px at 0px 150px, #1e293b, #0000),
+      radial-gradient(4px 100px at 300px 150px, #1e293b, #0000),
+      radial-gradient(1.5px 1.5px at 150px 75px, #1e293b 100%, #0000 150%),
+      radial-gradient(4px 100px at 0px 253px, #1e293b, #0000),
+      radial-gradient(4px 100px at 300px 253px, #1e293b, #0000),
+      radial-gradient(1.5px 1.5px at 150px 126.5px, #1e293b 100%, #0000 150%),
+      radial-gradient(4px 100px at 0px 204px, #1e293b, #0000),
+      radial-gradient(4px 100px at 300px 204px, #1e293b, #0000),
+      radial-gradient(1.5px 1.5px at 150px 102px, #1e293b 100%, #0000 150%),
+      radial-gradient(4px 100px at 0px 134px, #1e293b, #0000),
+      radial-gradient(4px 100px at 300px 134px, #1e293b, #0000),
+      radial-gradient(1.5px 1.5px at 150px 67px, #1e293b 100%, #0000 150%),
+      radial-gradient(4px 100px at 0px 179px, #1e293b, #0000),
+      radial-gradient(4px 100px at 300px 179px, #1e293b, #0000),
+      radial-gradient(1.5px 1.5px at 150px 89.5px, #1e293b 100%, #0000 150%),
+      radial-gradient(4px 100px at 0px 299px, #1e293b, #0000),
+      radial-gradient(4px 100px at 300px 299px, #1e293b, #0000),
+      radial-gradient(1.5px 1.5px at 150px 149.5px, #1e293b 100%, #0000 150%),
+      radial-gradient(4px 100px at 0px 215px, #1e293b, #0000),
+      radial-gradient(4px 100px at 300px 215px, #1e293b, #0000),
+      radial-gradient(1.5px 1.5px at 150px 107.5px, #1e293b 100%, #0000 150%),
+      radial-gradient(4px 100px at 0px 281px, #1e293b, #0000),
+      radial-gradient(4px 100px at 300px 281px, #1e293b, #0000),
+      radial-gradient(1.5px 1.5px at 150px 140.5px, #1e293b 100%, #0000 150%),
+      radial-gradient(4px 100px at 0px 158px, #1e293b, #0000),
+      radial-gradient(4px 100px at 300px 158px, #1e293b, #0000),
+      radial-gradient(1.5px 1.5px at 150px 79px, #1e293b 100%, #0000 150%),
+      radial-gradient(4px 100px at 0px 210px, #1e293b, #0000),
+      radial-gradient(4px 100px at 300px 210px, #1e293b, #0000),
+      radial-gradient(1.5px 1.5px at 150px 105px, #1e293b 100%, #0000 150%);
+    background-size:
+      300px 235px,
+      300px 235px,
+      300px 235px,
+      300px 252px,
+      300px 252px,
+      300px 252px,
+      300px 150px,
+      300px 150px,
+      300px 150px,
+      300px 253px,
+      300px 253px,
+      300px 253px,
+      300px 204px,
+      300px 204px,
+      300px 204px,
+      300px 134px,
+      300px 134px,
+      300px 134px,
+      300px 179px,
+      300px 179px,
+      300px 179px,
+      300px 299px,
+      300px 299px,
+      300px 299px,
+      300px 215px,
+      300px 215px,
+      300px 215px,
+      300px 281px,
+      300px 281px,
+      300px 281px,
+      300px 158px,
+      300px 158px,
+      300px 158px,
+      300px 210px,
+      300px 210px,
+      300px 210px;
+    animation: hi 150s linear infinite;
+  }
+
+  @keyframes hi {
+    0% {
+      background-position:
+        0px 220px,
+        3px 220px,
+        151.5px 337.5px,
+        25px 24px,
+        28px 24px,
+        176.5px 150px,
+        50px 16px,
+        53px 16px,
+        201.5px 91px,
+        75px 224px,
+        78px 224px,
+        226.5px 350.5px,
+        100px 19px,
+        103px 19px,
+        251.5px 121px,
+        125px 120px,
+        128px 120px,
+        276.5px 187px,
+        150px 31px,
+        153px 31px,
+        301.5px 120.5px,
+        175px 235px,
+        178px 235px,
+        326.5px 384.5px,
+        200px 121px,
+        203px 121px,
+        351.5px 228.5px,
+        225px 224px,
+        228px 224px,
+        376.5px 364.5px,
+        250px 26px,
+        253px 26px,
+        401.5px 105px,
+        275px 75px,
+        278px 75px,
+        426.5px 180px;
+    }
+
+    to {
+      background-position:
+        0px 6800px,
+        3px 6800px,
+        151.5px 6917.5px,
+        25px 13632px,
+        28px 13632px,
+        176.5px 13758px,
+        50px 5416px,
+        53px 5416px,
+        201.5px 5491px,
+        75px 17175px,
+        78px 17175px,
+        226.5px 17301.5px,
+        100px 5119px,
+        103px 5119px,
+        251.5px 5221px,
+        125px 8428px,
+        128px 8428px,
+        276.5px 8495px,
+        150px 9876px,
+        153px 9876px,
+        301.5px 9965.5px,
+        175px 13391px,
+        178px 13391px,
+        326.5px 13540.5px,
+        200px 14741px,
+        203px 14741px,
+        351.5px 14848.5px,
+        225px 18770px,
+        228px 18770px,
+        376.5px 18910.5px,
+        250px 5082px,
+        253px 5082px,
+        401.5px 5161px,
+        275px 6375px,
+        278px 6375px,
+        426.5px 6480px;
+    }
+  }
+}
+
+.booking-list {
+  max-height: 440px;
+  overflow-y: auto;
+  padding-right: 6px;
+}
+
+.booking-list::-webkit-scrollbar {
+  width: 8px;
+}
+
+.booking-list::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 4px;
+}
+
+.booking-list::-webkit-scrollbar-thumb {
+  background: #888;
+  border-radius: 4px;
+}
+
+.booking-list::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
+
+.ticket-info {
+  background-color: #f8f9fa;
+  border-radius: 10px;
+  padding: 15px;
+  margin-top: 10px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.08);
+}
+
+.ticket-row {
+  display: flex;
+  justify-content: space-between;
+  font-weight: 500;
+  margin-bottom: 8px;
+}
+
+.ticket-row span:first-child {
+  color: #333;
+}
+
+.ticket-row span:last-child {
+  color: #6c757d;
+}
+
+#foot {
+  background: #1E293B !important;
+  font-family: "Saira", sans-serif;
+  font-weight: 300;
+}
+
+.footer-container {
+  max-width: 600px;
+  margin: 0 auto;
+  height: 140px;
+  text-align: center;
+}
+
+.wrapper {
+  display: inline-flex;
+  list-style: none;
+  margin-top: 5px;
+  justify-content: center;
+  width: 100%;
+  padding: 0;
+}
+
+.wrapper .icon {
+  position: relative;
+  background: black;
+  border-radius: 50%;
+  overflow: hidden;
+  margin: 10px;
+  width: 50px;
+  height: 50px;
+  font-size: 18px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  box-shadow: 0 10px 10px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+  transition: all 0.2s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}
+
+
+.wrapper .tooltip {
+  position: absolute;
+  top: -40px;
+  font-size: 13px;
+  background: #fff;
+  color: #000;
+  padding: 5px 8px;
+  border-radius: 4px;
+  box-shadow: 0 10px 10px rgba(0, 0, 0, 0.1);
+  opacity: 0;
+  pointer-events: none;
+  z-index: 100;
+  transition: all 0.3s ease;
+}
+
+.wrapper .tooltip::before {
+  content: "";
+  position: absolute;
+  bottom: -4px;
+  left: 50%;
+  transform: translateX(-50%) rotate(45deg);
+  width: 8px;
+  height: 8px;
+  background: #fff;
+}
+
+.wrapper .icon:hover .tooltip {
+  opacity: 1;
+}
+
+.facebook:hover,
+.facebook:hover .tooltip,
+.facebook:hover .tooltip::before {
+  background: linear-gradient(45deg, #1877f2, #3b5998);
+  color: #fff;
+}
+
+.twitter:hover,
+.twitter:hover .tooltip,
+.twitter:hover .tooltip::before {
+  background: linear-gradient(45deg, #1DA1F2, #0d8ddb);
+  color: #fff;
+}
+
+.instagram:hover,
+.instagram:hover .tooltip,
+.instagram:hover .tooltip::before {
+  background: linear-gradient(45deg, #feda75, #fa7e1e, #d62976, #962fbf, #4f5bd5);
+  color: #fff;
+}
+
+
+.loadered {
+  color: black;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  font-weight: 500;
+  font-size: 25px;
+  -webkit-box-sizing: content-box;
+  box-sizing: content-box;
+  height: 40px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  border-radius: 8px;
+}
+
+.words {
+  overflow: hidden;
+  position: relative;
+}
+
+.words::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(var(--bg-color) 10%,
+      transparent 30%,
+      transparent 70%,
+      var(--bg-color) 90%);
+  z-index: 20;
+}
+
+.word {
+  display: block;
+  height: 100%;
+  padding-left: 6px;
+  color: #1E293B;
+  animation: spin_4991 4s infinite;
+}
+
+@keyframes spin_4991 {
+  10% {
+    -webkit-transform: translateY(-102%);
+    transform: translateY(-102%);
+  }
+
+  25% {
+    -webkit-transform: translateY(-100%);
+    transform: translateY(-100%);
+  }
+
+  35% {
+    -webkit-transform: translateY(-202%);
+    transform: translateY(-202%);
+  }
+
+  50% {
+    -webkit-transform: translateY(-200%);
+    transform: translateY(-200%);
+  }
+
+  60% {
+    -webkit-transform: translateY(-302%);
+    transform: translateY(-302%);
+  }
+
+  75% {
+    -webkit-transform: translateY(-300%);
+    transform: translateY(-300%);
+  }
+
+  85% {
+    -webkit-transform: translateY(-402%);
+    transform: translateY(-402%);
+  }
+
+  100% {
+    -webkit-transform: translateY(-400%);
+    transform: translateY(-400%);
+  }
+}
+
+@media (max-width: 480px) {
+  .loadered {
+    font-size: 16px;
+    height: 30px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+    margin-top: 20px;
+    margin-left: 1px;
+  }
+
+  .🤚 {
+    width: 60px;
+    height: 45px;
+    margin-left: 20px;
+  }
+
+  .👍 {
+    height: 28px;
+    bottom: -14%;
+  }
+
+  .👉 {
+    height: 25px;
+    bottom: 30%;
+    right: 60%;
+  }
+
+  .👉:before {
+    height: 20px;
+  }
+}
+
+@media (max-width: 768px) {
+  .loadered {
+    font-size: 20px;
+    height: 35px;
+    gap: 6px;
+  }
+
+  .🤚 {
+    width: 70px;
+    height: 50px;
+    margin-left: 40px;
+  }
+
+  .👍 {
+    height: 32px;
+    bottom: -16%;
+  }
+
+  .👉 {
+    height: 30px;
+    bottom: 31%;
+    right: 62%;
+  }
+
+  .👉:before {
+    height: 25px;
+  }
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background-color: #1e1e1e;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: #555;
+  border-radius: 10px;
+  border: 2px solid #1e1e1e;
+  transition: background-color 0.3s ease;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background-color: #777;
+}
+
+.cssbuttons-io {
+  position: relative;
+  font-family: inherit;
+  font-weight: 500;
+  font-size: 18px;
+  letter-spacing: 0.05em;
+  border-radius: 0.8em;
+  cursor: pointer;
+  border: none;
+  background: linear-gradient(to right, white, #1E293B);
+  color: ghostwhite;
+  overflow: hidden;
+}
+
+.cssbuttons-io span {
+  position: relative;
+  z-index: 10;
+  transition: color 0.4s;
+  display: inline-flex;
+  align-items: center;
+  padding: 0.8em 1.2em 0.8em 1.05em;
+}
+
+.cssbuttons-io::before,
+.cssbuttons-io::after {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+}
+
+.cssbuttons-io::before {
+  content: "";
+  background: #000;
+  width: 120%;
+  left: -10%;
+  transform: skew(30deg);
+  transition: transform 0.4s cubic-bezier(0.3, 1, 0.8, 1);
+}
+
+.cssbuttons-io:hover::before {
+  transform: translate3d(100%, 0, 0);
+}
+
+.cssbuttons-io:active {
+  transform: scale(0.95);
+}
+
+.hot {
+  padding: 1em 1em;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+  letter-spacing: 5px;
+  text-transform: uppercase;
+  cursor: pointer;
+  color: #2c9caf;
+  transition: all 1000ms;
+  font-size: 15px;
+  position: relative;
+  overflow: hidden;
+  outline: 2px solid #2c9caf;
+}
+
+.hot:hover {
+  color: #ffffff;
+  transform: scale(1.1);
+  outline: 2px solid #70bdca;
+  box-shadow: 4px 5px 17px -4px #268391;
+}
+
+.hot::before {
+  content: "";
+  position: absolute;
+  left: -50px;
+  top: 0;
+  width: 0;
+  height: 100%;
+  background-color: #2c9caf;
+  transform: skewX(45deg);
+  z-index: -1;
+  transition: width 1000ms;
+}
+
+.hot:hover::before {
+  width: 250%;
+}
+
+.tv-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.tv-screen {
+  position: relative;
+  width: 350px;
+  height: 200px;
+  background: black;
+  border: 10px solid #333;
+  border-radius: 10px;
+  box-shadow:
+    0 0 20px rgba(0, 0, 0, 0.8),
+    inset 0 0 50px rgba(255, 255, 255, 0.2);
+  overflow: hidden;
+}
+
+.static {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: repeating-linear-gradient(0deg,
+      #000,
+      #000 1px,
+      #111 1px,
+      #fff 1px,
+      #333 2px);
+  animation: flicker 0.1s steps(20) infinite;
+  z-index: 1;
+}
+
+.error-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: red;
+  font-size: 20px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  text-shadow: 2px 2px 5px black;
+  z-index: 2;
+  animation: glitch 0.5s infinite;
+}
+
+.tv-stand {
+  width: 150px;
+  height: 10px;
+  background: #333;
+  margin-top: 10px;
+  border-radius: 5px;
+  box-shadow: 0 5px 10px rgba(0, 0, 0, 0.7);
+}
+
+@keyframes flicker {
+  0% {
+    opacity: 0.8;
+    transform: scaleY(1);
+  }
+
+  50% {
+    opacity: 1;
+    transform: scaleY(1.01);
+  }
+
+  100% {
+    opacity: 0.7;
+    transform: scaleY(0.99);
+  }
+}
+
+@keyframes glitch {
+  0% {
+    transform: translate(-50%, -50%) skewX(5deg);
+    opacity: 0.9;
+  }
+
+  25% {
+    transform: translate(-50%, -50%) skewX(-5deg);
+    opacity: 0.8;
+  }
+
+  50% {
+    transform: translate(-50%, -50%) skewX(0deg);
+    opacity: 1;
+  }
+
+  75% {
+    transform: translate(-50%, -50%) skewX(-5deg);
+    opacity: 0.8;
+  }
+
+  100% {
+    transform: translate(-50%, -50%) skewX(5deg);
+    opacity: 0.9;
+  }
+}
+
+@media (max-width:500px) {
+  .tv-screen {
+    position: relative;
+    width: 300px;
+    height: 200px;
+    background: black;
+    border: 10px solid #333;
+    border-radius: 10px;
+    box-shadow:
+      0 0 20px rgba(0, 0, 0, 0.8),
+      inset 0 0 50px rgba(255, 255, 255, 0.2);
+    overflow: hidden;
+  }
+
+
+
+  .error-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: red;
+    font-size: 15px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    text-shadow: 2px 2px 5px black;
+    z-index: 2;
+    animation: glitch 0.5s infinite;
+  }
+}
+
+.contact-hero {
+  background: linear-gradient(45deg, #1E293B, #1E293B);
+  color: white;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.buttoning {
+  --😀: #000000ff;
+  --😀😀: #ffffffff;
+  cursor: pointer;
+  width: 144px;
+  height: 45px;
+  gap: 1rem;
+  font-size: 1.125em;
+  font-weight: 800;
+  letter-spacing: 2px;
+  color: #fff;
+  background: var(--😀);
+  border: 2px solid var(--😀😀);
+  border-radius: .75rem;
+  box-shadow: 0 8px 0 var(--😀😀);
+  transform: skew(-10deg);
+  transition: all .1s ease;
+  filter: drop-shadow(0 15px 20px var(--😀😀😀));
+}
+
+.buttoning:active {
+  letter-spacing: 0px;
+  transform: skew(-10deg) translateY(8px);
+  box-shadow: 0 0 0 var(--😀😀😀);
+}
+
+.info-box {
+  background-color: #f1f5f9;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
+  border: 2px solid black;
+}
+
+.form-box {
+  background-color: #1E293B;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: -10 0 10px rgba(0, 0, 0, 0.05);
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+@media (max-width: 768px) {
+  .buttoning {
+    width: 29%;
+    font-size: 1em;
+  }
+
+}
+
+@media (max-width: 480px) {
+  .buttoning {
+    width: 28%;
+    font-size: 0.85em;
+    padding: 0 10px;
+  }
+
+  .info-box {
+    background-color: #f1f5f9;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
+    font-size: 12px;
+  }
+
+  #holo {
+    margin-top: 0px !important;
+  }
+
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: "Ubuntu", sans-serif;
+  font-weight: 300;
+  font-style: normal;
+}
+
+p {
+  font-family: "Saira", sans-serif;
+  font-size: 1em;
+  font-weight: 300;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+
+#holo {
+  margin-top: 100px;
+}

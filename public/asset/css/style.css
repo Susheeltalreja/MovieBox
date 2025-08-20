@@ -1,0 +1,827 @@
+@import url('https://fonts.googleapis.com/css2?family=Bungee&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Lobster&family=Saira:ital,wght@0,100..900;1,100..900&family=Tektur:wght@400..900&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap');
+body {
+  background-color: #F8FAFC;
+  color: #000000;
+  font-family: 'Inter', sans-serif;
+
+}
+
+#nav {
+  background: #1E293B !important;
+  font-family: "Saira", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 300;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+
+.navbar-toggler {
+  width: 35px !important;
+  height: 26px !important;
+  position: relative !important;
+  border: none !important;
+  background: transparent;
+  z-index: 1001;
+}
+
+.navbar-toggler .line {
+  display: block;
+  height: 2px !important;
+  width: 100%;
+  background-color: white;
+  position: absolute;
+  left: 0;
+  transition: all 0.3s ease;
+  border-radius: 5px;
+}
+
+.navbar-toggler .top {
+  top: 0;
+}
+
+.navbar-toggler .middle {
+  top: 13px;
+}
+
+.navbar-toggler .bottom {
+  bottom: 0;
+}
+
+.navbar-toggler.active .top {
+  transform: rotate(45deg);
+  top: 13px;
+}
+
+.navbar-toggler.active .middle {
+  opacity: 0;
+}
+
+.navbar-toggler.active .bottom {
+  transform: rotate(-45deg);
+  bottom: 13px;
+}
+
+.bread {
+  font-family: "Intel One Mono", monospace;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+}
+
+#menu:hover {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.quick-action:hover {
+  background-color: #1E293B !important;
+  color: #000000 !important;
+  transform: scale(1.05);
+  transition: all 0.3s ease-in-out;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.quick-action span {
+  transition: color 0.3s;
+}
+
+.quick-action:hover span {
+  color: #ffffff !important;
+}
+
+
+#lists {
+  color: snow !important;
+
+}
+
+.navbar-toggler-icon {
+  filter: invert(100%);
+}
+
+#nav-h {
+  font-size: 30px;
+  font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+  letter-spacing: 1px;
+  color: snow !important;
+
+}
+
+#nav-s {
+  font-family: monospace;
+  color: snow !important;
+}
+
+.button {
+  all: unset;
+  cursor: pointer;
+  position: relative;
+  border-radius: 100em;
+  background-color: rgba(0, 0, 0, 0.75);
+  box-shadow:
+    -0.15em -0.15em 0.15em -0.075em rgba(255, 251, 251, 0.25),
+    0.0375em 0.0375em 0.0675em 0 rgba(5, 5, 5, 0.1);
+}
+
+.button::after {
+  content: "";
+  position: absolute;
+  z-index: 0;
+  width: calc(100% + 0.2em);
+  height: calc(100% + 0.2em);
+  top: -0.15em;
+  left: -0.15em;
+  border-radius: inherit;
+  background: linear-gradient(-135deg,
+      rgba(5, 5, 5, 0.5),
+      transparent 20%,
+      transparent 100%);
+  filter: blur(0.0125em);
+  opacity: 0.25;
+  mix-blend-mode: multiply;
+}
+
+.button .button-outer {
+  position: relative;
+  z-index: 1;
+  border-radius: inherit;
+  transition: box-shadow 300ms ease;
+  will-change: box-shadow;
+  box-shadow:
+    0 0.05em 0.05em -0.01em rgb(0, 0, 0),
+    0 0.01em 0.01em -0.01em rgba(0, 0, 0, 0.5),
+    0.15em 0.3em 0.1em -0.01em rgba(0, 0, 0, 0.25);
+}
+
+.button:hover .button-outer {
+  box-shadow:
+    0 0 0 0 rgb(255, 255, 255),
+    0 0 0 0 rgba(255, 255, 255, 0.5),
+    0 0 0 0 rgba(255, 255, 255, 0.25);
+}
+
+.button-inner {
+  --inset: 0.035em;
+  position: relative;
+  z-index: 1;
+  border-radius: inherit;
+  padding: 0.5em 0.9em;
+  background-image: linear-gradient(135deg,
+      rgba(230, 230, 230, 1),
+      rgba(180, 180, 180, 1));
+  transition:
+    box-shadow 300ms ease,
+    clip-path 250ms ease,
+    background-image 250ms ease,
+    transform 250ms ease;
+  will-change: box-shadow, clip-path, background-image, transform;
+  overflow: clip;
+  clip-path: inset(0 0 0 0 round 100em);
+  box-shadow:
+    /* 1 */
+    0 0 0 0 inset rgba(255, 255, 255, 0.1),
+    /* 2 */
+    -0.05em -0.05em 0.05em 0 inset rgba(255, 255, 255, 0.25),
+    /* 3 */
+    0 0 0 0 inset rgba(255, 255, 255, 0.1),
+    /* 4 */
+    0 0 0.05em 0.2em inset rgba(255, 255, 255, 0.25),
+    /* 5 */
+    0.025em 0.05em 0.1em 0 inset rgba(255, 255, 255, 1),
+    /* 6 */
+    0.12em 0.12em 0.12em inset rgba(255, 255, 255, 0.25),
+    /* 7 */
+    -0.075em -0.25em 0.25em 0.1em inset rgba(5, 5, 5, 0.25);
+}
+
+.button:hover .button-inner {
+  clip-path: inset(clamp(1px, 0.0625em, 2px) clamp(1px, 0.0625em, 2px) clamp(1px, 0.0625em, 2px) clamp(1px, 0.0625em, 2px) round 100em);
+  box-shadow:
+    /* 1 */
+    0.1em 0.15em 0.05em 0 inset rgba(5, 5, 5, 0.75),
+    /* 2 */
+    -0.025em -0.03em 0.05em 0.025em inset rgba(5, 5, 5, 0.5),
+    /* 3 */
+    0.25em 0.25em 0.2em 0 inset rgba(5, 5, 5, 0.5),
+    /* 4 */
+    0 0 0.05em 0.5em inset rgba(255, 255, 255, 0.15),
+    /* 5 */
+    0 0 0 0 inset rgba(255, 255, 255, 1),
+    /* 6 */
+    0.12em 0.12em 0.12em inset rgba(255, 255, 255, 0.25),
+    /* 7 */
+    -0.075em -0.12em 0.2em 0.1em inset rgba(5, 5, 5, 0.25);
+}
+
+.button .button-inner span {
+  position: relative;
+  z-index: 4;
+  letter-spacing: -0.05em;
+  font-weight: 500;
+  color: black;
+  background-image: linear-gradient(135deg,
+      rgba(25, 25, 25, 1),
+      rgba(75, 75, 75, 1));
+  -webkit-background-clip: text;
+  background-clip: text;
+  transition: transform 250ms ease;
+  display: block;
+  will-change: transform;
+  text-shadow: rgba(0, 0, 0, 0.1) 0 0 0.1em;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+}
+
+#bold {
+  color: black;
+}
+
+.button:hover .button-inner span {
+  transform: scale(0.975);
+}
+
+.button:active .button-inner {
+  transform: scale(0.975);
+}
+
+
+#sol {
+  color: #1E293B !important;
+  font-family: "Saira", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+
+#tab {
+  font-family: "DM Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 300 !important;
+  font-style: normal;
+
+}
+
+
+#heading {
+  color: #1E293B !important;
+  font-family: "Saira", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 800;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+
+#para {
+  font-family: "Lobster", sans-serif;
+  font-weight: 300;
+  font-style: normal;
+  letter-spacing: 1px;
+}
+
+#mal {
+  font-family: "Tektur", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 200;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+
+
+#row-1 {
+
+  border-bottom: 0.2px double #000000;
+
+}
+
+#a_c {
+  text-decoration: none;
+  color: #000000;
+  background-color: #FFFFFF;
+}
+
+#foot {
+  background: #1E293B !important;
+  font-family: "Saira", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 300;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+
+/* Movie-form CSS */
+
+#movie-form {
+  font-family: "Ubuntu", sans-serif;
+  font-weight: 300;
+  font-style: normal;
+
+}
+
+#head {
+  color: #1E293B !important;
+  font-family: "Saira", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 800;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+
+.move:focus {
+  border-color: #1E293B !important;
+  box-shadow: none !important;
+}
+
+.move:hover {
+  background-color: #F8FAFC;
+
+}
+
+/* Profile CSS */
+
+#pro-file {
+  border-bottom: 2px solid black;
+  border-radius: 500px;
+  font-family: "Saira", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 800;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+
+}
+
+@media (max-width: 980px) {
+  #nav {
+    background: #1E293B !important;
+    font-family: "Saira", sans-serif;
+    font-size: 1em;
+    font-weight: 300;
+    font-style: normal;
+    font-variation-settings:
+      "wdth" 100;
+  }
+
+  #lists {
+    color: snow !important;
+    margin-bottom: 40px;
+
+  }
+
+}
+
+@media (max-width: 768px) {
+  #nav {
+    background: #1E293B !important;
+    font-family: "Saira", sans-serif;
+    font-size: 1em;
+    font-weight: 300;
+    font-style: normal;
+    font-variation-settings:
+      "wdth" 100;
+  }
+
+  #lists {
+    color: snow !important;
+    margin-bottom: 40px;
+
+  }
+
+  #nav-img {
+    height: 70px !important;
+    width: 95px !important;
+  }
+
+  .button {
+    all: unset;
+    cursor: pointer;
+    position: relative;
+    border-radius: 100em;
+    background-color: rgba(0, 0, 0, 0.75);
+    box-shadow:
+      -0.15em -0.15em 0.15em -0.075em rgba(255, 251, 251, 0.25),
+      0.0375em 0.0375em 0.0675em 0 rgba(5, 5, 5, 0.1);
+    font-size: 0.7em;
+  }
+
+  .button::after {
+    content: "";
+    position: absolute;
+    z-index: 0;
+    width: calc(100% + 0.2em);
+    height: calc(100% + 0.2em);
+    top: -0.15em;
+    left: -0.15em;
+    border-radius: inherit;
+    background: linear-gradient(-135deg,
+        rgba(5, 5, 5, 0.5),
+        transparent 20%,
+        transparent 100%);
+    filter: blur(0.0125em);
+    opacity: 0.25;
+    mix-blend-mode: multiply;
+
+  }
+
+  .button .button-outer {
+    position: relative;
+    z-index: 1;
+    border-radius: inherit;
+    transition: box-shadow 300ms ease;
+    will-change: box-shadow;
+    box-shadow:
+      0 0.05em 0.05em -0.01em rgb(255, 255, 255),
+      0 0.01em 0.01em -0.01em rgba(255, 255, 255, 0.5),
+      0.15em 0.3em 0.1em -0.01em rgba(255, 255, 255, 0.25);
+  }
+
+  .button:hover .button-outer {
+    box-shadow:
+      0 0 0 0 rgb(255, 255, 255),
+      0 0 0 0 rgba(255, 255, 255, 0.5),
+      0 0 0 0 rgba(255, 255, 255, 0.25);
+  }
+
+  .button-inner {
+    --inset: 0.035em;
+    position: relative;
+    z-index: 1;
+    border-radius: inherit;
+    padding: 0.7em 1.1em;
+    background-image: linear-gradient(135deg,
+        rgba(230, 230, 230, 1),
+        rgba(180, 180, 180, 1));
+    transition:
+      box-shadow 300ms ease,
+      clip-path 250ms ease,
+      background-image 250ms ease,
+      transform 250ms ease;
+    will-change: box-shadow, clip-path, background-image, transform;
+    overflow: clip;
+    clip-path: inset(0 0 0 0 round 100em);
+    box-shadow:
+      /* 1 */
+      0 0 0 0 inset rgba(255, 255, 255, 0.1),
+      /* 2 */
+      -0.05em -0.05em 0.05em 0 inset rgba(255, 255, 255, 0.25),
+      /* 3 */
+      0 0 0 0 inset rgba(255, 255, 255, 0.1),
+      /* 4 */
+      0 0 0.05em 0.2em inset rgba(255, 255, 255, 0.25),
+      /* 5 */
+      0.025em 0.05em 0.1em 0 inset rgba(255, 255, 255, 1),
+      /* 6 */
+      0.12em 0.12em 0.12em inset rgba(255, 255, 255, 0.25),
+      /* 7 */
+      -0.075em -0.25em 0.25em 0.1em inset rgba(5, 5, 5, 0.25);
+  }
+
+  .button:hover .button-inner {
+    clip-path: inset(clamp(1px, 0.0625em, 2px) clamp(1px, 0.0625em, 2px) clamp(1px, 0.0625em, 2px) clamp(1px, 0.0625em, 2px) round 100em);
+    box-shadow:
+      /* 1 */
+      0.1em 0.15em 0.05em 0 inset rgba(5, 5, 5, 0.75),
+      /* 2 */
+      -0.025em -0.03em 0.05em 0.025em inset rgba(5, 5, 5, 0.5),
+      /* 3 */
+      0.25em 0.25em 0.2em 0 inset rgba(5, 5, 5, 0.5),
+      /* 4 */
+      0 0 0.05em 0.5em inset rgba(255, 255, 255, 0.15),
+      /* 5 */
+      0 0 0 0 inset rgba(255, 255, 255, 1),
+      /* 6 */
+      0.12em 0.12em 0.12em inset rgba(255, 255, 255, 0.25),
+      /* 7 */
+      -0.075em -0.12em 0.2em 0.1em inset rgba(5, 5, 5, 0.25);
+  }
+
+  .button .button-inner span {
+    position: relative;
+    z-index: 4;
+    letter-spacing: -0.05em;
+    font-weight: 500;
+    color: black;
+    background-image: linear-gradient(135deg,
+        rgba(25, 25, 25, 1),
+        rgba(75, 75, 75, 1));
+    -webkit-background-clip: text;
+    background-clip: text;
+    transition: transform 250ms ease;
+    display: block;
+    will-change: transform;
+    text-shadow: rgba(0, 0, 0, 0.1) 0 0 0.1em;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+  }
+
+  #bold {
+    color: black;
+  }
+
+  .button:hover .button-inner span {
+    transform: scale(0.975);
+  }
+
+  .button:active .button-inner {
+    transform: scale(0.975);
+  }
+
+
+}
+
+
+@media (max-width:576px) {
+
+  #nav {
+    background: #1E293B !important;
+    font-family: "Saira", sans-serif;
+    font-size: 1em;
+    font-weight: 300;
+    font-style: normal;
+    font-variation-settings:
+      "wdth" 100;
+  }
+
+  #lists {
+    color: snow !important;
+    margin-bottom: 0px !important;
+
+  }
+
+  .button {
+    all: unset;
+    cursor: pointer;
+    position: relative;
+    border-radius: 100em;
+    background-color: rgba(0, 0, 0, 0.75);
+    box-shadow:
+      -0.15em -0.15em 0.15em -0.075em rgba(255, 251, 251, 0.25),
+      0.0375em 0.0375em 0.0675em 0 rgba(5, 5, 5, 0.1);
+    font-size: 0.8em;
+    margin-bottom: 17px !important;
+    margin-top: 8px !important;
+
+  }
+
+  .button::after {
+    content: "";
+    position: absolute;
+    z-index: 0;
+    width: calc(100% + 0.2em);
+    height: calc(100% + 0.2em);
+    top: -0.15em;
+    left: -0.15em;
+    border-radius: inherit;
+    background: linear-gradient(-135deg,
+        rgba(5, 5, 5, 0.5),
+        transparent 20%,
+        transparent 100%);
+    filter: blur(0.0125em);
+    opacity: 0.25;
+    mix-blend-mode: multiply;
+  }
+
+  .button .button-outer {
+    position: relative;
+    z-index: 1;
+    border-radius: inherit;
+    transition: box-shadow 300ms ease;
+    will-change: box-shadow;
+    box-shadow:
+      0 0.05em 0.05em -0.01em rgb(0, 0, 0),
+      0 0.01em 0.01em -0.01em rgba(0, 0, 0, 0.5),
+      0.15em 0.3em 0.1em -0.01em rgba(0, 0, 0, 0.25);
+  }
+
+  .button:hover .button-outer {
+    box-shadow:
+      0 0 0 0 rgb(0, 0, 0),
+      0 0 0 0 rgba(0, 0, 0, 0.5),
+      0 0 0 0 rgba(0, 0, 0, 0.25);
+  }
+
+  .button-inner {
+    --inset: 0.035em;
+    position: relative;
+    z-index: 1;
+    border-radius: inherit;
+    padding: 0.2em 0.9em;
+    background-image: linear-gradient(135deg,
+        rgba(230, 230, 230, 1),
+        rgba(180, 180, 180, 1));
+    transition:
+      box-shadow 300ms ease,
+      clip-path 250ms ease,
+      background-image 250ms ease,
+      transform 250ms ease;
+    will-change: box-shadow, clip-path, background-image, transform;
+    overflow: clip;
+    clip-path: inset(0 0 0 0 round 100em);
+    box-shadow:
+      /* 1 */
+      0 0 0 0 inset rgba(255, 255, 255, 0.1),
+      /* 2 */
+      -0.05em -0.05em 0.05em 0 inset rgba(255, 255, 255, 0.25),
+      /* 3 */
+      0 0 0 0 inset rgba(255, 255, 255, 0.1),
+      /* 4 */
+      0 0 0.05em 0.2em inset rgba(255, 255, 255, 0.25),
+      /* 5 */
+      0.025em 0.05em 0.1em 0 inset rgba(255, 255, 255, 1),
+      /* 6 */
+      0.12em 0.12em 0.12em inset rgba(255, 255, 255, 0.25),
+      /* 7 */
+      -0.075em -0.25em 0.25em 0.1em inset rgba(5, 5, 5, 0.25);
+  }
+
+  .button:hover .button-inner {
+    clip-path: inset(clamp(1px, 0.0625em, 2px) clamp(1px, 0.0625em, 2px) clamp(1px, 0.0625em, 2px) clamp(1px, 0.0625em, 2px) round 100em);
+    box-shadow:
+      /* 1 */
+      0.1em 0.15em 0.05em 0 inset rgba(5, 5, 5, 0.75),
+      /* 2 */
+      -0.025em -0.03em 0.05em 0.025em inset rgba(5, 5, 5, 0.5),
+      /* 3 */
+      0.25em 0.25em 0.2em 0 inset rgba(5, 5, 5, 0.5),
+      /* 4 */
+      0 0 0.05em 0.5em inset rgba(255, 255, 255, 0.15),
+      /* 5 */
+      0 0 0 0 inset rgba(255, 255, 255, 1),
+      /* 6 */
+      0.12em 0.12em 0.12em inset rgba(255, 255, 255, 0.25),
+      /* 7 */
+      -0.075em -0.12em 0.2em 0.1em inset rgba(5, 5, 5, 0.25);
+  }
+
+  .button .button-inner span {
+    position: relative;
+    z-index: 4;
+    letter-spacing: -0.05em;
+    font-weight: 500;
+    color: black;
+    background-image: linear-gradient(135deg,
+        rgba(25, 25, 25, 1),
+        rgba(75, 75, 75, 1));
+    -webkit-background-clip: text;
+    background-clip: text;
+    transition: transform 250ms ease;
+    display: block;
+    will-change: transform;
+    text-shadow: rgba(0, 0, 0, 0.1) 0 0 0.1em;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+  }
+
+  #bold {
+    color: black;
+  }
+
+  .log-list {
+    padding-left: 5px !important;
+  }
+
+  .button:hover .button-inner span {
+    transform: scale(0.975);
+  }
+
+  .button:active .button-inner {
+    transform: scale(0.975);
+  }
+
+  .navbar-toggler {
+    width: 40px;
+    height: 30px;
+    position: relative;
+    border: none !important;
+    background: transparent;
+    z-index: 1001;
+  }
+
+  .navbar-toggler .line {
+    display: block;
+    height: 3px;
+    width: 100%;
+    background-color: white !important;
+    position: absolute;
+    left: 0;
+    transition: all 0.3s ease;
+    border-radius: 5px;
+  }
+
+  .navbar-toggler .top {
+    top: 0;
+  }
+
+  .navbar-toggler .middle {
+    top: 13px;
+  }
+
+  .navbar-toggler .bottom {
+    bottom: 0;
+  }
+
+  .navbar-toggler.active .top {
+    transform: rotate(45deg);
+    top: 13px;
+  }
+
+  .navbar-toggler.active .middle {
+    opacity: 0;
+  }
+
+  .navbar-toggler.active .bottom {
+    transform: rotate(-45deg);
+    bottom: 13px;
+  }
+
+  #heading {
+    color: #1E293B !important;
+    font-family: "Saira", sans-serif;
+    font-optical-sizing: auto;
+    font-size: 1.6em;
+    font-weight: 800;
+    font-style: normal;
+    font-variation-settings:
+      "wdth" 100;
+  }
+
+  #para {
+    font-family: "Lobster", sans-serif;
+    font-weight: 300;
+    font-style: normal;
+    letter-spacing: 0.5px;
+    font-size: 0.8em;
+  }
+
+  .bread {
+    font-size: 0.8em;
+  }
+
+}
+
+@media (max-width:392px) {
+  #heading {
+    color: #1E293B !important;
+    font-family: "Saira", sans-serif;
+    font-optical-sizing: auto;
+    font-size: 1.2em;
+    font-weight: 800;
+    font-style: normal;
+    font-variation-settings:
+      "wdth" 100;
+  }
+
+  #para {
+    font-family: "Lobster", sans-serif;
+    font-weight: 300;
+    font-style: normal;
+    letter-spacing: 0.5px;
+    font-size: 0.6em;
+  }
+
+  .bread {
+    font-size: 0.7em;
+  }
+
+}
+
+#dash-Sub {
+  font-size: 26px;
+}
+
+
+
+#dash-head {
+  font-size: 25px;
+}
+
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background-color: #1e1e1e;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: #555;
+  border-radius: 10px;
+  border: 2px solid #1e1e1e;
+  transition: background-color 0.3s ease;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background-color: #777;
+}
